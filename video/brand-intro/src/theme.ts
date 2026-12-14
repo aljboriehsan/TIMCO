@@ -23,6 +23,6 @@ export const HEIGHT = 1920;
 // Scene boundaries (seconds), placed in the pauses between voice-over sentences.
 // Voice-over (audio/brand-intro.wav): s1 1.20–5.25 · s2 6.10–10.77 · s3 11.62–19.00
 // (ACM 15.87, ISISPHARMA 16.89, Noreva 18.26) · s4 19.86–24.90 · s5 25.75–31.15 · s6 32.00–35.22
-export const BOUNDS = [0, 5.8, 11.3, 19.5, 25.4, 31.7, 38.36];
+export const BOUNDS = [0, 11.3, 19.5, 25.4, 31.7, 38.36];
 export const TRANSITION = 16; // frames
 export const TOTAL_FRAMES = Math.round(BOUNDS[BOUNDS.length - 1] * FPS);

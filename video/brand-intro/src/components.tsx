@@ -3,11 +3,16 @@ import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig} from 're
 import {noise2D} from '@remotion/noise';
 import {C, fontFamily} from './theme';
 
-// Global time in seconds for a scene whose sequence starts at `offset` seconds.
+// Animations are timed to the voice-over in seconds. Entrances take ~0.5 s to
+// settle, so the picture runs LEAD seconds ahead: an element is in place when
+// its word is spoken instead of arriving after it.
+export const LEAD = 0.35;
+
+// Animation time in seconds for a scene whose sequence starts at `offset` seconds.
 export const useGlobalTime = (offset: number) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  return frame / fps + offset;
+  return frame / fps + offset + LEAD;
 };
 
 export const Background: React.FC = () => {

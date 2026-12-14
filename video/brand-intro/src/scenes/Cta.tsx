@@ -56,16 +56,16 @@ export const Cta: React.FC<{offset: number}> = ({offset}) => {
           style={{
             display: 'flex',
             alignItems: 'center',
-            gap: 28,
+            gap: 20,
             background: '#25D366',
             borderRadius: 999,
-            padding: '26px 56px 26px 40px',
+            padding: '20px 44px 20px 32px',
             boxShadow: '0 24px 48px rgba(37,211,102,0.30)',
             scale: String(pulse),
           }}
         >
-          <WhatsAppIcon size={92} />
-          <span dir="ltr" style={{fontFamily, fontWeight: 800, fontSize: 76, color: '#fff', letterSpacing: 1}}>
+          <WhatsAppIcon size={62} />
+          <span dir="ltr" style={{fontFamily, fontWeight: 800, fontSize: 52, color: '#fff', letterSpacing: 1}}>
             0774 699 0111
           </span>
         </div>

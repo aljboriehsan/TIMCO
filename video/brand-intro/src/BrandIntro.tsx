@@ -5,14 +5,13 @@ import {TransitionSeries, linearTiming} from '@remotion/transitions';
 import {fade} from '@remotion/transitions/fade';
 import {Background} from './components';
 import {BOUNDS, FPS, TRANSITION} from './theme';
-import {Hook} from './scenes/Hook';
-import {LogoReveal} from './scenes/LogoReveal';
+import {Opening} from './scenes/Opening';
 import {Brands} from './scenes/Brands';
 import {Package} from './scenes/Package';
 import {Cta} from './scenes/Cta';
 import {Close} from './scenes/Close';
 
-const SCENES = [Hook, LogoReveal, Brands, Package, Cta, Close];
+const SCENES = [Opening, Brands, Package, Cta, Close];
 
 // Each scene ends at its boundary; every scene except the last is extended by
 // half a transition on each side so the cross-fades are centred on the boundary.
