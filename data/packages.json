@@ -1,0 +1,189 @@
+[
+  {
+    "id": 110,
+    "company": "ACM",
+    "category_ar": "العناية بالبشرة والحماية من الشمس",
+    "category_en": "Skin Care & Sun Protection",
+    "name_ar": "بكج ACM المتخصص للبشرة الدهنية والتخلص من الحبوب (Sébionex)",
+    "name_en": "ACM Specialized Package for Oily Skin & Acne (Sébionex)",
+    "product_ids": [
+      "105",
+      "106",
+      "108"
+    ],
+    "price": 86000,
+    "how_ar": "الصباح: ينظف الوجه بغسول Sébionex Gel، ويُتبع بواقي الشمس Medisun SPF 50+.\nالمساء: بعد الغسول، يُوزع كريم Sébionex Trio على الوجه لتقشير لطيف وعلاج الرؤوس السوداء واللمعان.",
+    "how_en": "Morning: cleanse the face with Sébionex Gel Nettoyant, followed by Medisun SPF 50+ sunscreen.\nEvening: after cleansing, apply Sébionex Trio cream for gentle exfoliation and to treat blackheads and shine.",
+    "mkt_ar": "الروتين الأمثل للبشرة الدهنية.. بكج Sébionex من ACM للتحكم باللمعان، التخلص من الرؤوس السوداء وحماية مضاعفة.",
+    "mkt_en": "The ideal routine for oily skin.. the Sébionex package from ACM to control shine, clear blackheads, and double protection.",
+    "products_total_price": 88000,
+    "saving": 2000,
+    "image": "images/products/110.jpg"
+  },
+  {
+    "id": 111,
+    "company": "ACM",
+    "category_ar": "التفتيح وتوحيد اللون",
+    "category_en": "Brightening & Tone Evening",
+    "name_ar": "بكج ACM لتفتيح الوجه والجسم (Dépiwhite)",
+    "name_en": "ACM Face & Body Brightening Package (Dépiwhite)",
+    "product_ids": [
+      "101",
+      "109",
+      "108"
+    ],
+    "price": 89000,
+    "how_ar": "الصباح: يوضع واقي الشمس Medisun على الوجه والمناطق المكشوفة.\nالمساء: يُستخدم جل Dépiwhite Activegel على الوجه لمناطق التصبغات، ويُدهن لوشن Dépiwhite Lait Corporel على مناطق الجسم الداكنة بعد الاستحمام.",
+    "how_en": "Morning: apply Medisun sunscreen to the face and exposed areas.\nEvening: apply Dépiwhite Activegel to pigmented areas of the face, and Dépiwhite Lait Corporel lotion to dark body areas after showering.",
+    "mkt_ar": "عناية فائقة وتفتيح مضاعف للوجه والجسم مع بكج Dépiwhite الحصري من ACM.. لبشرة ناصعة وموحدة اللون.",
+    "mkt_en": "Superior care and double brightening for face and body with ACM's exclusive Dépiwhite package.. for radiant, even-toned skin.",
+    "products_total_price": 91000,
+    "saving": 2000,
+    "image": "images/products/111.jpg"
+  },
+  {
+    "id": 112,
+    "company": "ACM",
+    "category_ar": "العناية بالشعر",
+    "category_en": "Hair Care",
+    "name_ar": "بكج ACM الشامل للعناية بالشعر والقشرة (Novophane)",
+    "name_en": "ACM Complete Hair & Dandruff Care Package (Novophane)",
+    "product_ids": [
+      "107",
+      "103",
+      "120"
+    ],
+    "price": 81000,
+    "how_ar": "الاستحمام: يُغسل الشعر بشامبو Novophane DS من 2-3 مرات أسبوعياً.\nيومياً: يُرش لوشن Novophane Reactional على الفروة ويدلك، وتُؤخذ كبسولتان من Novophane Capsules مع وجبة الطعام.",
+    "how_en": "Shower days: wash hair with Novophane.DS shampoo 2-3 times a week.\nDaily: spray Novophane Reactional lotion on the scalp and massage in, and take two Novophane Capsules with a meal.",
+    "mkt_ar": "أوقفي تساقط الشعر وتخلصي من القشرة نهائياً.. بكج Novophane الشامل من ACM لاستعادة كثافة وحيوية شعرك.",
+    "mkt_en": "Stop hair loss and get rid of dandruff for good.. ACM's comprehensive Novophane package to restore your hair's density and vitality.",
+    "products_total_price": 81000,
+    "saving": 0,
+    "image": "images/products/112.jpg"
+  },
+  {
+    "id": 113,
+    "company": "ACM",
+    "category_ar": "العناية بالجسم والعلاجات الخاصة",
+    "category_en": "Body Care & Special Treatments",
+    "name_ar": "بكج ACM المتخصص للعناية بالبهاق والتمويه الجمالي",
+    "name_en": "ACM Specialized Vitiligo Care & Cosmetic Camouflage Package",
+    "product_ids": [
+      "122",
+      "121"
+    ],
+    "price": 108000,
+    "how_ar": "يومياً: يُدهن جل Vitix على المناطق المصابة بالبهاق ومحيطها مرتين يومياً.\nللتمويه الجمالي: يُستخدم Viticolor Gel بفرشاة التوزيع المرفقة لتغطية البقع البيضاء وتلوينها بلون يطابق لون البشرة الطبيعي.",
+    "how_en": "Daily: apply Vitix gel to the vitiligo-affected areas and surrounding skin twice a day.\nFor cosmetic camouflage: use Viticolor Gel with the included applicator brush to cover white patches, matching the natural skin tone.",
+    "mkt_ar": "التغطية المثالية والعلاج الفعّال للبهاق في مجموعة واحدة.. بكج التمويه والعلاج المزدوج من ACM.",
+    "mkt_en": "The perfect coverage and effective treatment for vitiligo in one set.. ACM's dual camouflage-and-treatment package.",
+    "products_total_price": 108000,
+    "saving": 0,
+    "image": "images/products/113.jpg"
+  },
+  {
+    "id": 220,
+    "company": "ISISPHARMA",
+    "category_ar": "العناية بالبشرة والحماية من الشمس",
+    "category_en": "Skin Care & Sun Protection",
+    "name_ar": "بكج ISISPHARMA المتكامل لعلاج حب الشباب (Teen Derm)",
+    "name_en": "ISISPHARMA Complete Teen Acne Treatment Package (Teen Derm)",
+    "product_ids": [
+      "207",
+      "200",
+      "211"
+    ],
+    "price": 81000,
+    "how_ar": "الصباح: يُغسل الوجه بغسول Teen Derm Gel بلطف، ثم يُجفف ويوضع واقي الشمس Uveblock SPF 50+ قبل التعرض للشمس بـ 20 دقيقة.\nالمساء: يُغسل الوجه مرة أخرى بالغسول، ثم يوضع كريم Teen Derm K Concentrate على أماكن الحبوب والشوائب ويُترك طوال الليل.",
+    "how_en": "Morning: gently cleanse the face with Teen Derm Gel, dry, then apply Uveblock SPF 50+ sunscreen 20 minutes before sun exposure.\nEvening: cleanse the face again with the same gel, then apply Teen Derm K Concentrate cream to acne and blemishes and leave on overnight.",
+    "mkt_ar": "تخلصي من حب الشباب وآثاره المزعجة بخطوات بسيطة.. بكج Teen Derm المتكامل من ISISPHARMA لبشرة صافية ومثالية.",
+    "mkt_en": "Get rid of teen acne and its annoying marks in simple steps.. ISISPHARMA's complete Teen Derm package for clear, flawless skin.",
+    "products_total_price": 82000,
+    "saving": 1000,
+    "image": "images/products/220.jpg"
+  },
+  {
+    "id": 221,
+    "company": "ISISPHARMA",
+    "category_ar": "التفتيح وتوحيد اللون",
+    "category_en": "Brightening & Tone Evening",
+    "name_ar": "بكج ISISPHARMA المتقدم لعلاج التصبغات وتوحيد لون البشرة (Neotone)",
+    "name_en": "ISISPHARMA Advanced Pigmentation & Skin-Tone Package (Neotone)",
+    "product_ids": [
+      "215",
+      "209",
+      "208"
+    ],
+    "price": 76000,
+    "how_ar": "الصباح: توضع كمية بسيطة من Neotone Eyes حول محيط العين، ثم يُستخدم واقي الشمس Uveblock SPF 50+ Tinted.\nالمساء: يوضع Neotone Serum على كامل الوجه أو مناطق التصبغات، مع استمرار استخدام Neotone Eyes حول العينين.",
+    "how_en": "Morning: apply a small amount of Neotone Eyes around the eye contour, then apply Uveblock SPF 50+ Tinted sunscreen.\nEvening: apply Neotone Serum to the whole face or pigmented areas, continuing to use Neotone Eyes around the eyes.",
+    "mkt_ar": "قولي وداعاً للتصبغات والهالات السوداء.. بكج Neotone المتقدم من ISISPHARMA لتوحيد لون بشرتك وإشراقتها.",
+    "mkt_en": "Say goodbye to pigmentation and dark circles.. ISISPHARMA's advanced Neotone package to even out your skin tone and radiance.",
+    "products_total_price": 76000,
+    "saving": 0,
+    "image": "images/products/221.jpg"
+  },
+  {
+    "id": 330,
+    "company": "Noreva",
+    "category_ar": "تفتيح وعلاج التصبغات",
+    "category_en": "تفتيح وعلاج التصبغات",
+    "name_ar": "بكج Noreva المكثف للعناية بالبقع الداكنة",
+    "name_en": "Noreva Intensive Dark Spot Care Package",
+    "product_ids": [
+      "300",
+      "302"
+    ],
+    "price": 64000,
+    "how_ar": "الصباح: يوضع سيروم Trio White XP Anti-Dark Spot لتوحيد اللون (يُنصح باستعمال واقي شمس بعده).\nالمساء: يُستخدم كريم Trio A Intensive Depigmenting كعلاج مكثف للحد من البقع البنية.",
+    "how_en": "Morning: apply Trio White XP Anti-Dark Spot serum to even out skin tone (sunscreen recommended afterwards).\nEvening: apply Trio A Intensive Depigmenting cream as an intensive treatment to reduce brown spots.",
+    "mkt_ar": "الحل المكثف والفعّال للقضاء على البقع الداكنة المستعصية.. بكج Noreva لتفتيح وتجديد شباب بشرتك.",
+    "mkt_en": "The intensive, effective solution to eliminate stubborn dark spots.. the Noreva package to brighten and renew your skin.",
+    "products_total_price": 64000,
+    "saving": 0,
+    "image": "images/products/330.jpg"
+  },
+  {
+    "id": 440,
+    "company": "Parkville",
+    "category_ar": "تفتيح وعلاج التصبغات",
+    "category_en": "تفتيح وعلاج التصبغات",
+    "name_ar": "بكج StarVille (Parkville) لتفتيح وتوحيد لون الوجه",
+    "name_en": "StarVille (Parkville) Face Brightening & Tone-Evening Package",
+    "product_ids": [
+      "410",
+      "409",
+      "408"
+    ],
+    "price": 87000,
+    "how_ar": "الصباح والمساء: يُغسل الوجه برغوة StarVille Cleanser Foam.\nبعد التجفيف: يُستخدم كريم StarVille Whitening Cream على الوجه والرقبة، ويُربت StarVille Eye Contour Gel بلطف حول منطقة العينين.",
+    "how_en": "Morning & evening: cleanse the face with StarVille Cleanser Foam.\nAfter drying: apply StarVille Whitening Cream to the face and neck, and gently pat StarVille Eye Contour Gel around the eye area.",
+    "mkt_ar": "إشراقة لا مثيل لها ووجه خالٍ من التصبغات والهالات.. بكج StarVille المتكامل لروتين تفتيح يومي مثالي.",
+    "mkt_en": "An unmatched glow and a face free of pigmentation and dark circles.. the complete StarVille package for the perfect daily brightening routine.",
+    "products_total_price": 88000,
+    "saving": 1000,
+    "image": "images/products/440.jpg"
+  },
+  {
+    "id": 441,
+    "company": "Parkville",
+    "category_ar": "العناية بالبشرة والحماية من الشمس",
+    "category_en": "Skin Care & Sun Protection",
+    "name_ar": "بكج العناية بالبشرة الجافة والحساسة وترميم حاجز البشرة",
+    "name_en": "Dry & Sensitive Skin Care and Barrier Repair Package",
+    "product_ids": [
+      "405",
+      "411",
+      "204"
+    ],
+    "price": 83000,
+    "how_ar": "الصباح: يُغسل الوجه بغسول SHAAN Facial Cleanser، ويُوضع واقي الشمس Ruboril Expert SPF 50+.\nالمساء: بعد الغسول، يُدهن كريم SHAAN CICA لترميم حاجز البشرة وتهدئتها.",
+    "how_en": "Morning: cleanse the face with SHAAN Facial Cleanser, then apply Ruboril Expert SPF 50+ sunscreen.\nEvening: after cleansing, apply SHAAN CICA Cream to restore and soothe the skin barrier.",
+    "mkt_ar": "الهدوء والترطيب العميق لبشرتك الحساسة والجافة.. بكج العناية اليومية لترميم حاجز البشرة وحمايتها من الاحمرار.",
+    "mkt_en": "Calm and deep hydration for your sensitive, dry skin.. the daily care package to restore the skin barrier and protect it from redness.",
+    "products_total_price": 83000,
+    "saving": 0,
+    "image": "images/products/441.jpg"
+  }
+]
