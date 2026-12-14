@@ -3,10 +3,9 @@ import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig} from 're
 import {noise2D} from '@remotion/noise';
 import {C, fontFamily} from './theme';
 
-// Animations are timed to the voice-over in seconds. Entrances take ~0.5 s to
-// settle, so the picture runs LEAD seconds ahead: an element is in place when
-// its word is spoken instead of arriving after it.
-export const LEAD = 0.35;
+// Animations are timed to the voice-over in seconds. The picture runs LEAD
+// seconds ahead of the voice, so an element is in place when its word is spoken.
+export const LEAD = 0.7;
 
 // Animation time in seconds for a scene whose sequence starts at `offset` seconds.
 export const useGlobalTime = (offset: number) => {

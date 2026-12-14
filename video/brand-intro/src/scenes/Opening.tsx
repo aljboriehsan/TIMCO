@@ -1,14 +1,15 @@
 import React from 'react';
-import {AbsoluteFill, Easing, Img, interpolate, staticFile} from 'remotion';
+import {AbsoluteFill, Easing, OffthreadVideo, Sequence, interpolate, staticFile} from 'remotion';
 import {lerp, pop, prog} from '../anim';
 import {Green, Headline, useGlobalTime} from '../components';
 import {C, fontFamily} from '../theme';
 import {WORDMARK_PARTS, WORDMARK_SIZE} from '../wordmark-path';
 
 /*
- * Scene 1+2 (0 – 11.3 s): products fly in and circle on the two orbits of the
- * timco symbol, spin faster, shrink into the rings and become the logo. Then the
- * wordmark "تيمكو" is written stroke by stroke, and the subtitle follows.
+ * Scene 1+2 (0 – 11.3 s): a hand holds a phone scrolling the timco website
+ * (public/video/phone-site.mp4, the site composited on a green-screen clip).
+ * The phone pulls away, two light points draw the rings of the timco symbol,
+ * the wordmark "تيمكو" is written stroke by stroke, and the subtitle follows.
  *
  * Geometry is in the pixel space of symbol.png (1218 × 1076); the two rings were
  * fitted as ellipses (centre, semi-axes, rotation).
@@ -19,7 +20,6 @@ const RINGS = [
   {key: 'green', src: 'brand/symbol-green.png', color: C.green, cx: 612.5, cy: 543.5, a: 534, b: 192, rot: (-146 * Math.PI) / 180, phase: 0.35},
   {key: 'blue', src: 'brand/symbol-blue.png', color: '#15598C', cx: 600.4, cy: 526.6, a: 600, b: 178, rot: (142.1 * Math.PI) / 180, phase: 0},
 ];
-const PRODUCTS = ['106', '201', '302', '107', '209', '405', '120', '211', '301', '109', '207', '411', '303', '200'];
 
 // Logo lock-up (same proportions as logo-ar.png, 860 px wide)
 const K = 860 / 2603;
@@ -27,10 +27,11 @@ const LOCK = {symLeft: 110, symTop: 690 - (SYMBOL.h * K) / 2};
 const WM = {left: LOCK.symLeft + 1351 * K, top: LOCK.symTop + 319 * K, w: WORDMARK_SIZE.w * K, h: WORDMARK_SIZE.h * K};
 
 // Timeline (scene time = voice time + LEAD, see components.tsx)
-const SPIN_START = 4.85;
-const DONE = 6.05; // symbol complete
-const SLIDE = 6.45;
-const WRITE = 6.55;
+const PHONE_OUT = 5.0;
+const SPIN_START = 5.4;
+const DONE = 6.55; // symbol complete
+const SLIDE = 6.85;
+const WRITE = 6.9;
 
 const easeInOut = Easing.bezier(0.65, 0, 0.35, 1);
 
@@ -59,42 +60,23 @@ export const Opening: React.FC<{offset: number}> = ({offset}) => {
   const t = useGlobalTime(offset);
 
   // where the symbol sits on screen and how big it is
-  const merge = prog(t, SPIN_START, 1.15, easeInOut);
+  const grow = prog(t, SPIN_START, 1.3, easeInOut);
   const slide = prog(t, SLIDE, 0.8, easeInOut);
   const bounce = Math.sin(Math.PI * prog(t, DONE, 0.45, Easing.linear)) * 0.06;
-  const scale = K * (lerp(2.4, 1.3, merge) * (1 - slide) + 1 * slide + bounce);
+  const scale = K * (lerp(1.6, 1.3, grow) * (1 - slide) + 1 * slide + bounce);
   const centre = {
     x: lerp(540, LOCK.symLeft + REF.x * K, slide),
-    y: lerp(lerp(1090, 690, merge), LOCK.symTop + REF.y * K, slide),
+    y: lerp(690, LOCK.symTop + REF.y * K, slide),
   };
   const toScreen = (p: {x: number; y: number}) => ({x: centre.x + (p.x - REF.x) * scale, y: centre.y + (p.y - REF.y) * scale});
 
   const phi = spin(t);
   const sweep = Math.min(2 * Math.PI, phi - spin(SPIN_START));
   const drawing = t >= SPIN_START && t < DONE + 0.1;
-  const productScale = 1 - prog(t, 5.15, 0.75, Easing.in(Easing.cubic));
-  const headOut = prog(t, 4.85, 0.45);
-
-  // products: 7 per ring, evenly spaced
-  const items = PRODUCTS.map((id, i) => {
-    const r = RINGS[i % 2];
-    const theta = r.phase + ((Math.floor(i / 2) * 2 * Math.PI) / 7) + phi;
-    const p = toScreen(onRing(r, theta));
-    const depth = Math.sin(theta); // >0 = front half of the orbit
-    const enter = prog(t, 0.15 + i * 0.06, 1.0);
-    const from = {x: 540 + (p.x - 540) * 3.2, y: 1090 + (p.y - 1090) * 3.2 + (i % 3 - 1) * 200};
-    return {
-      id,
-      x: lerp(from.x, p.x, enter),
-      y: lerp(from.y, p.y, enter),
-      s: (0.82 + 0.18 * depth) * productScale * lerp(1.4, 1, enter),
-      o: Math.min(1, enter * 2) * Math.min(1, productScale * 3),
-      z: Math.round(depth * 100) + 200,
-    };
-  });
+  const headOut = prog(t, 4.9, 0.4);
+  const phoneOut = prog(t, PHONE_OUT, 0.5, easeInOut);
 
   const ringBox = {left: centre.x - REF.x * scale, top: centre.y - REF.y * scale, w: SYMBOL.w * scale, h: SYMBOL.h * scale};
-  const guide = prog(t, 0.3, 1.4, Easing.inOut(Easing.cubic)) * (1 - prog(t, 5.3, 0.5));
 
   // decorative orbits around the finished lock-up
   const deco = prog(t, 7.0, 1.4, Easing.inOut(Easing.cubic));
@@ -102,6 +84,14 @@ export const Opening: React.FC<{offset: number}> = ({offset}) => {
 
   return (
     <AbsoluteFill>
+      {/* the phone browsing the site */}
+      <Sequence durationInFrames={180} layout="none">
+        <AbsoluteFill style={{opacity: 1 - phoneOut, scale: String(lerp(1, 1.12, phoneOut)), filter: `blur(${phoneOut * 14}px)`}}>
+          <OffthreadVideo src={staticFile('video/phone-site.mp4')} muted style={{width: '100%', height: '100%'}} />
+          <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(246,248,249,0.92) 0%, rgba(246,248,249,0.75) 22%, rgba(246,248,249,0) 36%)'}} />
+        </AbsoluteFill>
+      </Sequence>
+
       {/* headlines */}
       <Headline top={235} style={{...pop(t, 0.25), opacity: prog(t, 0.25) * (1 - headOut), translate: `0 ${(1 - prog(t, 0.25)) * 40 - headOut * 30}px`}}>
         العنايةُ بالبشرة
@@ -131,7 +121,7 @@ export const Opening: React.FC<{offset: number}> = ({offset}) => {
         ))}
       </svg>
 
-      {/* orbit guides + the two rings of the symbol, drawn by an elliptical sweep */}
+      {/* the two rings of the symbol, drawn by an elliptical sweep */}
       <svg
         viewBox={`0 0 ${SYMBOL.w} ${SYMBOL.h}`}
         style={{position: 'absolute', left: ringBox.left, top: ringBox.top, width: ringBox.w, height: ringBox.h, overflow: 'visible'}}
@@ -143,22 +133,6 @@ export const Opening: React.FC<{offset: number}> = ({offset}) => {
             </mask>
           ))}
         </defs>
-        {RINGS.map((r) => (
-          <ellipse
-            key={`g-${r.key}`}
-            cx={r.cx}
-            cy={r.cy}
-            rx={r.a}
-            ry={r.b}
-            transform={`rotate(${(r.rot * 180) / Math.PI} ${r.cx} ${r.cy})`}
-            fill="none"
-            stroke={r.color}
-            strokeOpacity={0.5}
-            strokeWidth={3 / scale}
-            strokeDasharray={`${7 / scale} ${9 / scale}`}
-            opacity={guide}
-          />
-        ))}
         {t >= SPIN_START &&
           RINGS.map((r) => (
             <image key={r.key} href={staticFile(r.src)} width={SYMBOL.w} height={SYMBOL.h} mask={drawing && sweep < 2 * Math.PI ? `url(#m-${r.key})` : undefined} />
@@ -208,31 +182,6 @@ export const Opening: React.FC<{offset: number}> = ({offset}) => {
           />
         );
       })}
-
-      {/* products */}
-      {items.map((it) => (
-        <div
-          key={it.id}
-          style={{
-            position: 'absolute',
-            left: it.x - 105,
-            top: it.y - 130,
-            width: 210,
-            height: 260,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            scale: String(Math.max(0, it.s)),
-            opacity: it.o,
-            zIndex: it.z,
-          }}
-        >
-          <Img
-            src={staticFile(`products/${it.id}.png`)}
-            style={{maxWidth: 210, maxHeight: 260, objectFit: 'contain', filter: 'drop-shadow(0 14px 16px rgba(27,36,48,0.22))'}}
-          />
-        </div>
-      ))}
 
       {/* wordmark: outlines written right to left, then filled */}
       <svg
