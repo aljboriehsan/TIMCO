@@ -232,7 +232,7 @@
 Timco-Project/
 ├── README.md                  ← هذا الملف
 ├── .gitignore                ← يستثني video/*/out
-├── video/                    ← نظام توليد إعلانات الفيديو (render.mjs + مجلد لكل إعلان)
+├── video/                    ← إعلانات الفيديو: render.mjs + مجلد لكل إعلان، وbrand-intro (Remotion)
 ├── audio/                    ← الموسيقى المرخصة (music/) وتسجيلات الفويس أوفر (vo/)
 ├── brand/
 │   ├── brand.json             ← الألوان والخطوط والتواصل بصيغة آلية
@@ -325,6 +325,26 @@ Timco-Project/
   - `node video/render.mjs video/110` يولّد الملف `video/110/out/timco-110.mp4`.
   - `--stills 2,10,20` يولّد صوراً للمعاينة عند تلك الثواني.
 - مجلد `out/` مستثنى من git.
+
+### فيديو التعريف بتيمكو (`video/brand-intro/`)
+
+مشروع Remotion، مقاس 1080×1920، ومدته 38.4 ثانية بصوت Sara وموسيقى `calm-ambient-01`.
+
+- **المشاهد** في `src/scenes/`، كل مشهد في ملف:
+  1- `Hook`: شبكة منتجات، ويبقى منها المنتج 201 بحلقة خضراء.
+  2- `LogoReveal`: رسم الشعار مع "متجرُ العنايةِ الصيدلانية".
+  3- `Brands`: بطاقات ACM وISISPHARMA وNoreva، تظهر كل بطاقة لحظة نطق اسمها.
+  4- `Package`: البكج 220 ينفتح إلى منتجاته الثلاث (تنظيف، علاج، حماية).
+  5- `Cta`: الواتساب و`@timcoiq`.
+  6- `Close`: الشعار مع "الجمال... برؤية طبية".
+- **التوقيت:** حدود المشاهد في `src/theme.ts` (`BOUNDS`)، وتوقيت كل حركة مكتوب بالثانية من بداية الفيديو، مطابقاً للصوت.
+- **الأصول** في `public/`: منتجات مفرّغة بنموذج BiRefNet ومدققة بالعين، والشعارات، والصوت (نسخة من `audio/mixes/brand-intro_calm-ambient-01.wav`).
+- **الخط:** Cairo مضمّن في `public/fonts/` بدل `@remotion/google-fonts`، لأن متصفح التوليد في البيئة السحابية لا يصل إلى خطوط Google عبر بروكسي الشبكة.
+- **التشغيل** من داخل `video/brand-intro`:
+  - `npm install` مرة واحدة.
+  - `npx remotion studio` للمعاينة.
+  - `npx remotion render BrandIntro out/brand-intro.mp4 --crf=18` للتصدير.
+  - في البيئة السحابية أضف `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`، لأن تنزيل متصفح Remotion محجوب.
 
 ### الصوت (`audio/`)
 
