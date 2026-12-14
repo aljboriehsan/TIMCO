@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>timco — بكج 110 (Sébionex)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#1F5C8B;--green:#4FA75A;--ink:#1B2430;--ink-soft:#586474;--line:#E4E9EC;--paper:#F6F8F9;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{width:1080px;height:1920px;overflow:hidden;}
+  body{font-family:'Cairo',sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;}
+  .lat{font-family:'Inter','Cairo',sans-serif;direction:ltr;unicode-bidi:isolate;}
+  .g{color:var(--green);}
+  .abs{position:absolute;}
+  #stage{position:absolute;inset:0;overflow:hidden;}
+
+  /* ---------- background ---------- */
+  #bg{position:absolute;inset:0;background:linear-gradient(180deg,#E3EEF5 0%,#EEF4F7 45%,#F6F8F9 62%);}
+  .blob{position:absolute;border-radius:50%;}
+  #table{position:absolute;left:0;right:0;top:1180px;bottom:0;
+    background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.92) 22%,#fff 40%);}
+  #tableLine{position:absolute;left:0;right:0;top:1330px;height:2px;
+    background:linear-gradient(90deg,transparent,rgba(31,92,139,.10),transparent);}
+
+  /* ---------- persistent ---------- */
+  #topLogo{position:absolute;top:70px;left:50%;width:300px;margin-left:-150px;}
+  #caption{position:absolute;left:70px;right:70px;top:1410px;min-height:170px;
+    display:flex;align-items:flex-start;justify-content:center;text-align:center;
+    font-weight:800;font-size:50px;line-height:1.45;color:var(--blue);}
+  #caption .lat,#caption .num{color:var(--green);white-space:nowrap;}
+
+  /* ---------- scenes ---------- */
+  .scene{position:absolute;left:0;top:0;width:1080px;height:1400px;transform-origin:50% 55%;}
+  .center{left:0;right:0;text-align:center;}
+  .chip{display:inline-flex;align-items:center;gap:16px;background:#fff;border:3px solid var(--green);
+    border-radius:999px;padding:14px 38px;font-size:52px;font-weight:700;color:var(--ink);
+    box-shadow:0 14px 30px rgba(31,92,139,.12);}
+  .chip i{width:16px;height:16px;border-radius:50%;background:var(--green);display:inline-block;}
+  .prod{position:absolute;transform-origin:50% 100%;}
+  .prod img{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%;
+    filter:drop-shadow(0 24px 22px rgba(27,36,48,.20));}
+  .shadow{position:absolute;height:34px;border-radius:50%;
+    background:radial-gradient(ellipse at center,rgba(27,36,48,.28) 0%,rgba(27,36,48,0) 70%);}
+  .pill{display:inline-flex;align-items:center;gap:14px;border-radius:999px;padding:10px 30px;
+    font-size:40px;font-weight:700;}
+  .dots{position:absolute;top:250px;left:0;right:0;display:flex;justify-content:center;gap:18px;direction:rtl;}
+  .dots span{width:64px;height:10px;border-radius:5px;background:rgba(31,92,139,.18);}
+  .dots span.on{background:var(--green);}
+  .badge{width:110px;height:110px;border-radius:50%;background:var(--green);color:#fff;
+    font-family:'Inter',sans-serif;font-weight:800;font-size:64px;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 12px 28px rgba(79,167,90,.35);}
+  .benefit{display:flex;align-items:flex-start;gap:18px;font-size:45px;font-weight:700;line-height:1.35;color:var(--ink);margin-bottom:34px;}
+  .benefit svg{flex:0 0 52px;height:52px;margin-top:6px;}
+  .cta-btn{display:flex;align-items:center;justify-content:center;gap:22px;width:820px;height:132px;margin:0 auto;
+    border-radius:999px;font-size:56px;font-weight:800;color:#fff;box-shadow:0 18px 36px rgba(27,36,48,.18);}
+  .cta-btn svg{width:64px;height:64px;}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bg">
+    <div class="blob" id="b1"></div><div class="blob" id="b2"></div><div class="blob" id="b3"></div><div class="blob" id="b4"></div>
+  </div>
+  <div id="table"></div><div id="tableLine"></div>
+
+  <!-- ===== 1. HOOK ===== -->
+  <div class="scene" id="s-hook">
+    <div class="abs center" id="h-l1" style="top:330px;font-size:150px;font-weight:900;color:var(--blue);line-height:1.2;">بشرتِك</div>
+    <div class="abs center" id="h-l2" style="top:510px;font-size:150px;font-weight:900;color:var(--blue);line-height:1.2;">دهنية<span class="g">؟</span></div>
+    <div class="abs center" id="h-c1" style="top:780px;"><span class="chip"><i></i>لمعة زايدة</span></div>
+    <div class="abs center" id="h-c2" style="top:930px;"><span class="chip"><i></i>حبوب</span></div>
+    <div class="abs center" id="h-c3" style="top:1080px;"><span class="chip"><i></i>رؤوس سوداء</span></div>
+  </div>
+
+  <!-- ===== 2. PACKAGE ===== -->
+  <div class="scene" id="s-package">
+    <div class="abs center" id="p-kick" style="top:270px;"><span class="pill" style="background:var(--green);color:#fff;">الحل الكامل بـ 3 خطوات</span></div>
+    <div class="abs center" id="p-title" style="top:370px;font-size:104px;font-weight:900;color:var(--blue);line-height:1.25;">بكج <span class="lat g">Sébionex</span></div>
+    <div class="abs center" id="p-sub" style="top:520px;font-size:48px;font-weight:700;color:var(--ink-soft);">من مختبرات <span class="lat" style="color:var(--blue);font-weight:800;">ACM</span> الفرنسية</div>
+    <div class="shadow" id="p-sh1"></div><div class="shadow" id="p-sh2"></div><div class="shadow" id="p-sh3"></div>
+    <div class="prod" id="p-trio"><img data-cut="106"></div>
+    <div class="prod" id="p-gel"><img data-cut="105"></div>
+    <div class="prod" id="p-sun"><img data-cut="108"></div>
+  </div>
+
+  <!-- ===== 3–5. STEPS (built from STEPS below) ===== -->
+  <div id="stepsHost"></div>
+
+  <!-- ===== 6. PRICE ===== -->
+  <div class="scene" id="s-price">
+    <div class="shadow" id="r-sh1"></div><div class="shadow" id="r-sh2"></div><div class="shadow" id="r-sh3"></div>
+    <div class="prod" id="r-trio"><img data-cut="106"></div>
+    <div class="prod" id="r-gel"><img data-cut="105"></div>
+    <div class="prod" id="r-sun"><img data-cut="108"></div>
+    <div class="abs center" id="r-head" style="top:740px;font-size:62px;font-weight:800;color:var(--ink);">روتين كامل بـ <span class="g">3</span> خطوات</div>
+    <div class="abs center" id="r-old" style="top:850px;font-size:58px;font-weight:700;color:var(--ink-soft);">
+      <span style="position:relative;display:inline-block;">بدل <span class="lat">88,000</span> د.ع<span id="r-strike" style="position:absolute;right:-8px;top:52%;height:6px;background:#D9534F;border-radius:3px;"></span></span>
+    </div>
+    <div class="abs center" id="r-new" style="top:930px;line-height:1;">
+      <span class="lat" style="font-size:210px;font-weight:800;color:var(--blue);letter-spacing:-4px;">86,000</span>
+      <span style="font-size:76px;font-weight:800;color:var(--blue);">د.ع</span>
+    </div>
+    <div class="abs center" id="r-save" style="top:1190px;"><span class="pill" style="background:rgba(79,167,90,.14);color:#2F7D3B;font-size:46px;">توفير <span class="lat">2,000</span> د.ع</span></div>
+  </div>
+
+  <!-- ===== 7. CTA ===== -->
+  <div class="scene" id="s-cta">
+    <img id="c-logo" src="../../brand/logo/logo-horizontal-ar-transparent.png" class="abs" style="top:250px;left:240px;width:600px;">
+    <div class="abs center" id="c-tag" style="top:600px;font-size:76px;font-weight:900;color:var(--blue);">الجمال... <span class="g">برؤية طبية</span></div>
+    <div class="abs center" id="c-head" style="top:790px;font-size:58px;font-weight:800;color:var(--ink);">اطلبي الآن</div>
+    <div class="abs center" id="c-wa" style="top:900px;">
+      <div class="cta-btn" style="background:var(--green);">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
+        <span class="lat">0774 699 0111</span>
+      </div>
+    </div>
+    <div class="abs center" id="c-ig" style="top:1065px;">
+      <div class="cta-btn" style="background:var(--blue);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="#fff" stroke="none"/></svg>
+        <span class="lat">@timcoiq</span>
+      </div>
+    </div>
+  </div>
+
+  <img id="topLogo" src="../../brand/logo/logo-horizontal-en-transparent.png">
+  <div id="caption"></div>
+</div>
+
+<script>
+/* ================= data ================= */
+const CHECK = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#4FA75A"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const SUN = '<svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
+const MOON = '<svg viewBox="0 0 24 24" width="38" height="38" fill="currentColor"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>';
+const STEPS = [
+  {id:'step1', n:1, label:'الخطوة الأولى', title:'التنظيف', name:'Sébionex Gel Nettoyant', cut:'105',
+   when:[SUN,'صباحاً',MOON,'ومساءً'],
+   benefits:['ينظّف المسام بعمق','يقلّل الدهون واللمعة','لطيف للاستخدام اليومي']},
+  {id:'step2', n:2, label:'الخطوة الثانية', title:'العلاج', name:'Sébionex Trio', cut:'106',
+   when:[MOON,'مساءً'],
+   benefits:['يقلّل الحبوب والرؤوس السوداء','يقشّر بلطف ويصغّر مظهر المسام','يتحكم باللمعة لفترة أطول']},
+  {id:'step3', n:3, label:'الخطوة الثالثة', title:'الحماية', name:'Medisun SPF 50+', cut:'108',
+   when:[SUN,'صباحاً'],
+   benefits:['حماية عالية من <span class="lat">UVA/UVB</span>','يقي من التصبّغات الجديدة','ضروري مع العلاجات المقشّرة']},
+];
+
+/* build step scenes */
+const host = document.getElementById('stepsHost');
+for (const s of STEPS){
+  const d = document.createElement('div'); d.className='scene'; d.id='s-'+s.id;
+  d.innerHTML = `
+    <div class="dots">${[1,2,3].map(i=>`<span class="${i<=s.n?'on':''}"></span>`).join('')}</div>
+    <div class="abs center k-head" style="top:300px;display:flex;justify-content:center;align-items:center;gap:26px;">
+      <div class="badge">${s.n}</div>
+      <div style="font-size:58px;font-weight:800;color:var(--ink-soft);">${s.label}</div>
+    </div>
+    <div class="abs center k-title" style="top:420px;font-size:128px;font-weight:900;color:var(--blue);line-height:1.2;">${s.title}</div>
+    <div class="abs center k-name" style="top:590px;font-size:52px;font-weight:800;color:var(--green);"><span class="lat">${s.name}</span></div>
+    <div class="abs center k-when" style="top:672px;">
+      <span class="pill" style="background:#fff;color:var(--blue);border:2px solid var(--line);">
+        ${s.when.map(w=>w.startsWith('<svg')?w:`<span>${w}</span>`).join('')}
+      </span></div>
+    <div class="shadow k-shadow" style="left:85px;width:370px;top:1312px;"></div>
+    <div class="prod k-prod" style="left:50px;top:790px;width:440px;height:540px;"><img data-cut="${s.cut}"></div>
+    <div class="abs k-ben" style="right:50px;width:550px;top:860px;">
+      ${s.benefits.map(b=>`<div class="benefit">${CHECK}<span>${b}</span></div>`).join('')}
+    </div>`;
+  host.appendChild(d);
+}
+
+/* ================= helpers ================= */
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1) => Math.min(b,Math.max(a,x));
+const P = (t,a,d) => clamp((t-a)/d);
+const eOut = x => 1-Math.pow(1-x,3);
+const eInOut = x => x<.5 ? 4*x*x*x : 1-Math.pow(-2*x+2,3)/2;
+const eBack = x => { const c1=1.70158,c3=c1+1; return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2); };
+const lerp = (a,b,x) => a+(b-a)*x;
+function pop(el, p, {y=50, s=.85, x=0}={}){            // fade + rise + scale-in
+  const e = eBack(p), o = eOut(p);
+  el.style.opacity = o;
+  el.style.transform = `translate(${lerp(x,0,o)}px,${lerp(y,0,o)}px) scale(${lerp(s,1,e)})`;
+}
+function rise(el, p, dist=260){                        // product rises onto the table
+  const o = eOut(p);
+  el.style.opacity = clamp(p*2.5);
+  el.style.transform = `translateY(${lerp(dist,0,o)}px)`;
+}
+function wrapLatin(txt){
+  return txt
+    .replace(/([A-Za-zÀ-ÿ][A-Za-zÀ-ÿ0-9+\-\/]*(?:\s+[A-Za-zÀ-ÿ0-9+][A-Za-zÀ-ÿ0-9+\-\/]*)*)/g,'<span class="lat">$1</span>')
+    .replace(/(\d[\d,]*)(?![^<]*<\/span>)/g,'<span class="num lat">$1</span>');
+}
+
+/* ================= product cut-outs (white background → transparent) ================= */
+async function cutout(src){
+  const img = new Image(); img.src = src; await img.decode();
+  const w=img.naturalWidth, h=img.naturalHeight;
+  const c=document.createElement('canvas'); c.width=w; c.height=h;
+  const x=c.getContext('2d'); x.drawImage(img,0,0);
+  const d=x.getImageData(0,0,w,h), a=d.data;
+  const isBg = i => { const r=a[i],g=a[i+1],b=a[i+2]; const mn=Math.min(r,g,b), mx=Math.max(r,g,b); return mn>=236 && mx-mn<14; };
+  const seen=new Uint8Array(w*h), stack=[];
+  for(let i=0;i<w;i++){stack.push(i, (h-1)*w+i);} for(let j=0;j<h;j++){stack.push(j*w, j*w+w-1);}
+  while(stack.length){
+    const p=stack.pop(); if(seen[p]) continue; if(!isBg(p*4)) continue;
+    seen[p]=1; a[p*4+3]=0;
+    const px=p%w, py=(p/w)|0;
+    if(px>0) stack.push(p-1); if(px<w-1) stack.push(p+1); if(py>0) stack.push(p-w); if(py<h-1) stack.push(p+w);
+  }
+  // 1-px feather on the edge
+  for(let p=0;p<w*h;p++){ if(seen[p]) continue;
+    const px=p%w, py=(p/w)|0;
+    const nb=(px>0&&seen[p-1])||(px<w-1&&seen[p+1])||(py>0&&seen[p-w])||(py<h-1&&seen[p+w]);
+    if(nb){ const mn=Math.min(a[p*4],a[p*4+1],a[p*4+2]); a[p*4+3]=Math.round(255*clamp((255-mn)/60,.35,1)); }
+  }
+  x.putImageData(d,0,0);
+  // crop to content
+  let x0=w,y0=h,x1=0,y1=0;
+  for(let p=0;p<w*h;p++){ if(a[p*4+3]>20){const px=p%w,py=(p/w)|0; if(px<x0)x0=px; if(px>x1)x1=px; if(py<y0)y0=py; if(py>y1)y1=py;} }
+  const o=document.createElement('canvas'); o.width=x1-x0+1; o.height=y1-y0+1;
+  o.getContext('2d').drawImage(c,x0,y0,o.width,o.height,0,0,o.width,o.height);
+  return {url:o.toDataURL('image/png'), w:o.width, h:o.height};
+}
+
+/* ================= timeline ================= */
+let TL = null, SCENES = {}, LINES = [];
+window.setup = async function(timeline){
+  TL = timeline; LINES = timeline.lines;
+  for (const s of timeline.scenes) SCENES[s.id] = s;
+  const cache = {};
+  for (const im of document.querySelectorAll('img[data-cut]')){
+    const id = im.dataset.cut;
+    cache[id] = cache[id] || await cutout(`../../images/products/${id}.jpg`);
+    im.src = cache[id].url;
+  }
+  await Promise.all([...document.images].map(i => i.complete ? 0 : i.decode()));
+  await document.fonts.ready;
+  layoutRows();
+  return {fonts:[...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family+' '+f.weight)};
+};
+
+/* place a row of three products standing on a baseline */
+function placeRow(prefix, baseline, heights, centers){
+  const ids = ['trio','gel','sun'];
+  ids.forEach((k,i)=>{
+    const el = $(prefix+'-'+k), h = heights[i], w = h*0.62;
+    Object.assign(el.style,{left:(centers[i]-w/2)+'px', top:(baseline-h)+'px', width:w+'px', height:h+'px'});
+    const sh = $(prefix+'-sh'+(i+1));
+    Object.assign(sh.style,{left:(centers[i]-w*0.55)+'px', width:(w*1.1)+'px', top:(baseline-18)+'px'});
+  });
+}
+function layoutRows(){
+  placeRow('p', 1330, [500,640,500], [250,540,830]);
+  placeRow('r', 690,  [300,380,300], [330,540,750]);
+}
+
+function sceneAlpha(id, t){
+  const s = SCENES[id]; if(!s) return 0;
+  const first = s === TL.scenes[0], last = s === TL.scenes[TL.scenes.length-1];
+  const a = first ? 1 : P(t, s.start-0.15, 0.35);
+  const b = last ? 1 : 1-P(t, s.end-0.2, 0.35);
+  return Math.min(a,b);
+}
+function showScene(id, t){
+  const el = $('s-'+id), a = sceneAlpha(id,t), s = SCENES[id];
+  el.style.display = a<=0.001 ? 'none' : 'block';
+  el.style.opacity = a;
+  const lt = t - s.start, dur = s.end - s.start;
+  el.style.transform = `scale(${1 + 0.025*clamp(lt/dur)})`;   // slow push-in
+  return {on: a>0.001, lt, dur};
+}
+
+/* ================= render(t) ================= */
+let lastCap = -1;
+window.render = function(t){
+  // background drift
+  const k = t*0.35;
+  const B = [['b1',  -180+60*Math.sin(k),      120+40*Math.cos(k*.8), 760, 'rgba(31,92,139,.30)'],
+             ['b2',   640+50*Math.cos(k*.9),   -60+50*Math.sin(k*.7), 680, 'rgba(79,167,90,.26)'],
+             ['b3',   520+70*Math.sin(k*.6),   560+40*Math.cos(k),    620, 'rgba(31,92,139,.16)'],
+             ['b4',  -120+50*Math.cos(k*.7),   780+40*Math.sin(k*.9), 560, 'rgba(79,167,90,.16)']];
+  for (const [id,x,y,r,c] of B){
+    Object.assign($(id).style,{left:x+'px',top:y+'px',width:r+'px',height:r+'px',
+      background:`radial-gradient(circle at center, ${c} 0%, rgba(255,255,255,0) 68%)`});
+  }
+
+  // HOOK
+  let S = showScene('hook', t);
+  if (S.on){ const lt=S.lt;
+    pop($('h-l1'), P(lt,0.00,0.55), {y:60,s:.8});
+    pop($('h-l2'), P(lt,0.25,0.55), {y:60,s:.8});
+    ['h-c1','h-c2','h-c3'].forEach((id,i)=>{
+      const st = 0.45 + i*0.28 + Math.min(1.1, S.dur*0.18);
+      pop($(id), P(lt,st,0.5), {y:40,s:.6});
+    });
+  }
+
+  // PACKAGE
+  S = showScene('package', t);
+  if (S.on){ const lt=S.lt;
+    pop($('p-kick'),  P(lt,0.05,0.5), {y:30});
+    pop($('p-title'), P(lt,0.20,0.6), {y:50});
+    pop($('p-sub'),   P(lt,0.45,0.5), {y:30});
+    [['p-gel',0.30],['p-trio',0.55],['p-sun',0.75]].forEach(([id,st],i)=>{ rise($(id), P(lt,st,0.8)); });
+    [['p-sh1',0.55],['p-sh2',0.30],['p-sh3',0.75]].forEach(([id,st])=>{ $(id).style.opacity = eOut(P(lt,st+0.3,0.6)); });
+  }
+
+  // STEPS
+  for (const s of STEPS){
+    S = showScene(s.id, t);
+    if (!S.on) continue; const lt=S.lt, el=$('s-'+s.id);
+    pop(el.querySelector('.k-head'),  P(lt,0.00,0.5), {y:30,s:.9});
+    pop(el.querySelector('.k-title'), P(lt,0.12,0.55), {y:50,s:.85});
+    pop(el.querySelector('.k-name'),  P(lt,0.30,0.5), {y:25,s:.95});
+    pop(el.querySelector('.k-when'),  P(lt,0.45,0.5), {y:25,s:.9});
+    const pr = el.querySelector('.k-prod'), pp = eOut(P(lt,0.15,0.75));
+    pr.style.opacity = clamp(P(lt,0.15,0.3));
+    pr.style.transform = `translateX(${lerp(-420,0,pp)}px) rotate(${lerp(-8,0,pp)}deg)`;
+    el.querySelector('.k-shadow').style.opacity = eOut(P(lt,0.55,0.5));
+    [...el.querySelectorAll('.benefit')].forEach((b,i)=>{
+      const st = 0.7 + i*Math.max(0.35, (S.dur-1.6)/4);
+      pop(b, P(lt,st,0.45), {x:60,y:0,s:.95});
+    });
+  }
+
+  // PRICE
+  S = showScene('price', t);
+  if (S.on){ const lt=S.lt;
+    [['r-gel',0.0],['r-trio',0.12],['r-sun',0.24]].forEach(([id,st])=>rise($(id), P(lt,st,0.6), 160));
+    ['r-sh1','r-sh2','r-sh3'].forEach(id=>$(id).style.opacity = eOut(P(lt,0.4,0.5)));
+    pop($('r-head'), P(lt,0.20,0.5), {y:30});
+    pop($('r-old'),  P(lt,0.45,0.45), {y:20});
+    $('r-strike').style.width = `calc(${eInOut(P(lt,0.85,0.4))*100}% + 16px)`;
+    $('r-strike').style.opacity = P(lt,0.85,0.05);
+    pop($('r-new'),  P(lt,1.05,0.6), {y:40,s:.6});
+    pop($('r-save'), P(lt,1.55,0.5), {y:20,s:.8});
+  }
+
+  // CTA
+  S = showScene('cta', t);
+  if (S.on){ const lt=S.lt;
+    pop($('c-logo'), P(lt,0.00,0.7), {y:40,s:.8});
+    pop($('c-tag'),  P(lt,Math.max(0.5, S.dur-3.2),0.6), {y:30});
+    pop($('c-head'), P(lt,0.30,0.5), {y:30});
+    pop($('c-wa'),   P(lt,0.55,0.55), {y:40,s:.8});
+    pop($('c-ig'),   P(lt,0.80,0.55), {y:40,s:.8});
+  }
+  // top logo hides during the CTA (big logo there)
+  const cta = SCENES['cta'];
+  $('topLogo').style.opacity = cta ? 1-P(t, cta.start-0.2, 0.4) : 1;
+
+  // captions
+  const capBox = $('caption');
+  if (!TL.captions){ capBox.style.opacity = 0; return; }
+  let idx = -1;
+  for (let i=0;i<LINES.length;i++){ const L=LINES[i]; const nextStart = LINES[i+1] ? LINES[i+1].start : TL.total;
+    if (t >= L.start-0.1 && t < nextStart-0.1) idx = i; }
+  if (idx !== lastCap){ capBox.innerHTML = idx>=0 ? `<span>${wrapLatin(LINES[idx].caption)}</span>` : ''; lastCap = idx; }
+  if (idx >= 0){
+    const L = LINES[idx], nextStart = LINES[idx+1] ? LINES[idx+1].start : TL.total + 1;
+    const a = P(t, L.start-0.1, 0.25) * (1 - P(t, nextStart-0.3, 0.2));
+    capBox.style.opacity = a; capBox.style.transform = `translateY(${lerp(18,0,eOut(P(t,L.start-0.1,0.3)))}px)`;
+  }
+};
+</script>
+</body>
+</html>
