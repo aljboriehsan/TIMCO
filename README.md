@@ -226,6 +226,7 @@ Timco-Project/
 ├── README.md                  ← هذا الملف
 ├── .gitignore                ← يستثني video/*/out
 ├── video/                    ← نظام توليد إعلانات الفيديو (render.mjs + مجلد لكل إعلان)
+├── audio/                    ← الموسيقى المرخصة (music/) وتسجيلات الفويس أوفر (vo/)
 ├── brand/
 │   ├── brand.json             ← الألوان والخطوط والتواصل بصيغة آلية
 │   ├── logo/                  ← 4 نسخ من الشعار
@@ -317,6 +318,26 @@ Timco-Project/
   - `node video/render.mjs video/110` يولّد الملف `video/110/out/timco-110.mp4`.
   - `--stills 2,10,20` يولّد صوراً للمعاينة عند تلك الثواني.
 - مجلد `out/` مستثنى من git.
+
+### الصوت (`audio/`)
+
+- **`audio/music/`:** مقاطع موسيقية من Pixabay، ترخيصها يسمح بالاستخدام التجاري. اسم كل ملف: الطابع، ثم اسم الفنان ورقم المقطع في Pixabay.
+
+| الملف | الطابع | الفنان | المدة |
+|---|---|---|---|
+| `calm-ambient-01_atlasaudio-625684.mp3` | هادئ | atlasaudio | 122 ث |
+| `calm-ambient-02_atlasaudio-606216.mp3` | هادئ | atlasaudio | 68 ث |
+| `spa-01_prettyjohn1-537659.mp3` | سبا، ناعم | prettyjohn1 | 68 ث |
+| `corporate-01_jonasblakewood-567320.mp3` | تجاري، إيقاعي | jonasblakewood | 36 ث |
+| `corporate-02_paulyudin-574000.mp3` | تجاري، إيقاعي | paulyudin | 101 ث |
+
+- **`audio/vo/`:** تسجيلات الفويس أوفر.
+  - `brand-intro_sara-v4_original.mp3` هو فيديو التعريف بالمتجر كما خرج من ElevenLabs (صوت Sara، نموذج v4، Stability 50، Similarity 70)، ومدته 32.2 ثانية.
+  - `brand-intro_sara-v4_paced.wav` هو النسخة نفسها بعد إطالة الصمت بعد كل جملة إلى 0.85 ثانية، ومدتها 34.2 ثانية.
+- **إعدادات الدمج:**
+  - الصوت بمستوى -16 LUFS، والموسيقى بمستوى -24 LUFS.
+  - الموسيقى تنخفض تلقائياً أثناء الكلام (sidechain)، فتبقى أخفض من الصوت بنحو 12 ديسيبل.
+  - الناتج النهائي بمستوى -14 LUFS، وهو المعتاد في منصات التواصل.
 
 ### قواعد عامة
 
