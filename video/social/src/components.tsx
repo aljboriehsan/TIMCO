@@ -56,7 +56,8 @@ export const Product: React.FC<{
   style?: React.CSSProperties;
   shadow?: string | false;
   reflect?: boolean;
-}> = ({id, cx, bottom, h, maxW = 900, style, shadow = 'drop-shadow(0 26px 26px rgba(27,36,48,0.22))', reflect}) => (
+  fill?: boolean;
+}> = ({id, cx, bottom, h, maxW = 900, style, shadow = 'drop-shadow(0 26px 26px rgba(27,36,48,0.22))', reflect, fill}) => (
   <div
     style={{
       position: 'absolute',
@@ -71,7 +72,14 @@ export const Product: React.FC<{
       ...style,
     }}
   >
-    <Img src={staticFile(`products/${id}.png`)} style={{maxHeight: h, maxWidth: maxW, objectFit: 'contain', filter: shadow || undefined}} />
+    <Img
+      src={staticFile(`products/${id}.png`)}
+      style={
+        fill
+          ? {width: maxW, height: h, objectFit: 'contain', objectPosition: '50% 100%', filter: shadow || undefined}
+          : {maxHeight: h, maxWidth: maxW, objectFit: 'contain', filter: shadow || undefined}
+      }
+    />
     {reflect && (
       <Img
         src={staticFile(`products/${id}.png`)}
