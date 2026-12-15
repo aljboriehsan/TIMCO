@@ -413,3 +413,13 @@ Timco-Project/
 - **التكرارات:** الملفات المكررة (نفس المحتوى بالبايت) نُسخت مرة واحدة فقط.
 
 _آخر تحديث لهذا الدليل: 14 ديسمبر 2026._
+
+## نشر الموقع (Cloudflare Pages)
+
+- **المشروع:** `timco` في حساب Cloudflare الخاص بتيمكو، والفرع الإنتاجي `main`.
+- **الرابط:** https://timco.pages.dev ، والدومين الخاص يُضاف لاحقاً من Custom domains في المشروع.
+- **التحديث:** يُنشر محتوى مجلد `website/` فقط. انسخه إلى مجلد مؤقت خارج المستودع ثم شغّل:
+  `npx wrangler@4 pages deploy <المجلد> --project-name timco --branch main`
+  - يحتاج متغيري `CLOUDFLARE_API_TOKEN` (مفتاح بصلاحية Cloudflare Pages ← Edit) و`CLOUDFLARE_ACCOUNT_ID`.
+  - لا تشغّل `wrangler pages project create` من جذر المستودع: الإصدار 4 ينشئ فيه ملف `wrangler.jsonc` ويحاول النشر كـ Worker.
+- **لا يُحفظ المفتاح في المستودع.**
