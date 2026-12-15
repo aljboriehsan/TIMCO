@@ -1,0 +1,924 @@
+{
+ "note": "English versions of the corrected product texts in marketing-content.json (mkt, why, how), same order and ids.",
+ "products": [
+  {
+   "id": "100",
+   "mkt": "Hydration that soothes without clogging pores. Sébionex Hydra by ACM is the ideal partner for oily skin during acne treatment.",
+   "why": [
+    "Deeply moisturises oily and combination skin without a greasy feel.",
+    "Repairs the skin barrier weakened by acne treatments.",
+    "Soothes redness, irritation and tightness.",
+    "Light texture that does not clog pores."
+   ],
+   "how": [
+    "Use morning and evening after washing the face with a suitable cleanser and patting it dry.",
+    "Take a pea-sized amount and spread it over the forehead, cheeks and chin.",
+    "Massage in gentle circles until fully absorbed, focusing on dry or irritated areas.",
+    "In the morning, apply sunscreen two minutes later.",
+    "Suitable alongside drying acne treatments to ease the dryness and redness they cause."
+   ]
+  },
+  {
+   "id": "101",
+   "mkt": "A few drops each evening for clearer, brighter skin. Dépiwhite Activegel by ACM targets pigmentation at its source.",
+   "why": [
+    "Reduces the look of dark spots, melasma and sun marks.",
+    "Evens skin tone and gives a visible glow.",
+    "Light, fast-absorbing gel suited to most skin types.",
+    "Works on pigmentation caused by the sun and by ageing."
+   ],
+   "how": [
+    "Use in the evening only, on clean and completely dry skin.",
+    "Put 2–3 drops on the fingertips and spread over the whole face or on dark spots only.",
+    "Massage gently until absorbed, avoiding the eye area and lips.",
+    "A light moisturiser can follow if the skin feels dry.",
+    "The next morning, use SPF 50+ sunscreen, as the sun brings pigmentation back.",
+    "Results usually show after 4–8 weeks of regular use."
+   ]
+  },
+  {
+   "id": "102",
+   "mkt": "Deep cleansing with the gentleness of a medical bar. Sébionex Pain by ACM for oily skin free of impurities.",
+   "why": [
+    "A soap-free medical cleansing bar, gentle on the skin.",
+    "Removes excess oil and impurities without harsh drying.",
+    "Helps prevent clogged pores and breakouts.",
+    "Suitable for the face and body (back and chest)."
+   ],
+   "how": [
+    "Use once or twice a day (morning and evening).",
+    "Wet the skin with lukewarm water, then rub the bar between wet hands to make a lather.",
+    "Spread the lather over the face (or body) and massage in circles for 30–60 seconds, focusing on the T-zone.",
+    "Rinse well and pat dry with a clean towel.",
+    "Follow with a light moisturiser suited to oily skin.",
+    "Keep the bar on a dry dish between uses."
+   ]
+  },
+  {
+   "id": "103",
+   "mkt": "Beautiful hair starts from within. Novophane Capsules by ACM: complete nutrition for stronger roots and thicker hair.",
+   "why": [
+    "Nourishes hair follicles with vitamins, minerals and amino acids.",
+    "Reduces hair loss and strengthens weak hair.",
+    "Improves hair density and shine over time.",
+    "Also supports healthy nails."
+   ],
+   "how": [
+    "Take two capsules a day (or as stated on the pack).",
+    "Swallow with a full glass of water during or right after a meal.",
+    "Take daily without a break for at least 3 months, as the hair growth cycle is slow.",
+    "For best results, use with Novophane shampoo and lotion.",
+    "Consult a doctor before use during pregnancy, breastfeeding or with chronic illness."
+   ]
+  },
+  {
+   "id": "104",
+   "mkt": "A targeted, fast topical treatment for molluscum contagiosum. Molutrex by ACM.",
+   "why": [
+    "Designed to treat molluscum contagiosum, common in children and adults.",
+    "A painless topical alternative to freezing or curettage.",
+    "Easy to use at home.",
+    "Helps stop the spots spreading to other areas of the body."
+   ],
+   "how": [
+    "Use as directed by a doctor, usually twice a day (morning and evening).",
+    "Wash and dry the area well before use.",
+    "Apply the solution precisely to each spot only, with the pen or the applicator provided, avoiding the healthy skin around it.",
+    "Let it dry completely before dressing.",
+    "Stop when slight redness or inflammation appears around the spot: this is a sign the treatment is working.",
+    "Do not use on the face or sensitive areas except under medical supervision, and wash hands after each use."
+   ]
+  },
+  {
+   "id": "105",
+   "mkt": "Your morning starts with clean, fresh skin. Sébionex Gel Nettoyant by ACM gently removes oil and impurities.",
+   "why": [
+    "Deeply cleanses oily and acne-prone skin.",
+    "Reduces shine and oil production.",
+    "Purifies pores and reduces blackheads.",
+    "Gentle formula that does not dry the skin with daily use."
+   ],
+   "how": [
+    "Use twice a day, morning and evening.",
+    "Wet the skin with lukewarm water.",
+    "Put a small amount on the hands and rub into a lather.",
+    "Spread over the face in circles for one minute, focusing on the nose, forehead and chin.",
+    "Rinse well, then pat the skin dry.",
+    "Follow with a suitable moisturiser, then sunscreen in the morning."
+   ]
+  },
+  {
+   "id": "106",
+   "mkt": "Three actions in one cream: purifies, gently exfoliates and reduces shine. Sébionex Trio by ACM.",
+   "why": [
+    "Reduces spots, blackheads and whiteheads.",
+    "Gently exfoliates and minimises the look of pores.",
+    "Controls shine for longer.",
+    "Improves skin texture and leaves it smoother."
+   ],
+   "how": [
+    "Use once or twice a day on clean, dry skin.",
+    "Apply a thin layer to the whole face or to breakout-prone areas.",
+    "Massage gently until fully absorbed.",
+    "In the first week, use it in the evening only so the skin can adjust.",
+    "Use sunscreen in the morning, as it contains exfoliating ingredients.",
+    "Avoid the eye area and lips."
+   ]
+  },
+  {
+   "id": "107",
+   "mkt": "Goodbye to dandruff and itching. Novophane DS by ACM soothes the scalp and restores its balance.",
+   "why": [
+    "Treats oily and dry dandruff and seborrhoeic dermatitis.",
+    "Relieves scalp itching and redness.",
+    "Reduces excess oil.",
+    "Restores the scalp's natural balance."
+   ],
+   "how": [
+    "Use 2–3 times a week, more often if dandruff is severe.",
+    "Wet the hair and scalp well with lukewarm water.",
+    "Apply a suitable amount directly to the scalp and massage with the fingertips (not the nails) into a lather.",
+    "Leave on the scalp for 2–3 minutes.",
+    "Rinse well; repeat if dandruff is heavy.",
+    "Continue for at least 4 weeks, then use once a week to prevent recurrence."
+   ]
+  },
+  {
+   "id": "108",
+   "mkt": "No pigmentation, no sunburn, no early wrinkles. Medisun SPF 50+ by ACM, your daily shield against the sun.",
+   "why": [
+    "Very high, broad-spectrum protection against UVA and UVB.",
+    "Prevents new pigmentation and protects the results of brightening treatments.",
+    "Protects against sunburn and premature ageing.",
+    "Essential for anyone using exfoliants, acne or brightening treatments."
+   ],
+   "how": [
+    "Apply as the last step of the morning routine, after moisturiser.",
+    "Use a generous amount (about two finger-lengths for the face and neck).",
+    "Spread evenly over the face, neck, ears and all exposed areas.",
+    "Apply 15–20 minutes before going out.",
+    "Reapply every two hours in the sun, and after sweating, swimming or wiping the face.",
+    "Use daily, even on cloudy days and indoors near windows."
+   ]
+  },
+  {
+   "id": "109",
+   "mkt": "Because the body deserves the same care as the face. Dépiwhite Lait Corporel by ACM brightens and evens body skin tone.",
+   "why": [
+    "Lightens dark areas of the body and evens the tone.",
+    "Reduces spots and sun marks on the arms and legs.",
+    "Moisturises and leaves the skin soft.",
+    "Light lotion texture for large areas."
+   ],
+   "how": [
+    "Use once or twice a day, ideally right after a shower.",
+    "Pat the skin dry, leaving it slightly damp.",
+    "Apply the lotion to the areas to brighten: knees, elbows, underarms, neck and dark areas.",
+    "Massage in circles until fully absorbed.",
+    "Protect exposed areas with sunscreen during the day.",
+    "Results appear gradually after 4–8 weeks of regular use."
+   ]
+  },
+  {
+   "id": "120",
+   "mkt": "Strengthen your hair from the roots, every day. Novophane Reactional by ACM, an intensive anti-hair-loss lotion.",
+   "why": [
+    "Reduces reactive hair loss caused by stress, seasonal change or after childbirth.",
+    "Strengthens follicles and stimulates new growth.",
+    "Improves scalp health.",
+    "Easy to use, no rinsing needed."
+   ],
+   "how": [
+    "Use daily on a clean scalp, dry or damp.",
+    "Part the hair into sections and spray the lotion directly onto the scalp (not the hair).",
+    "Massage with the fingertips in circles for one minute to stimulate circulation.",
+    "Do not rinse after use.",
+    "Continue for at least 3 months to see results.",
+    "For the strongest results, use with Novophane capsules and shampoo."
+   ]
+  },
+  {
+   "id": "121",
+   "mkt": "Confidence starts with your natural colour. Viticolor by ACM covers white patches with a shade close to your skin.",
+   "why": [
+    "Cosmetically covers vitiligo patches with a shade close to the skin's.",
+    "Lasts for several days and does not wash off easily.",
+    "Boosts confidence at events and in daily life.",
+    "Suitable for the face, hands and body."
+   ],
+   "how": [
+    "Use once a day or as needed on clean, dry skin.",
+    "Apply a small amount to the white patch only, with the applicator or a fingertip.",
+    "Spread in a thin, even layer up to the edge of the patch.",
+    "Wash hands right after use to avoid staining.",
+    "The colour develops over a few hours; add a second layer for a deeper shade.",
+    "Use alongside the treatment prescribed by a doctor, not instead of it."
+   ]
+  },
+  {
+   "id": "122",
+   "mkt": "A scientific step towards restoring your skin colour. Vitix by ACM helps repigmentation in vitiligo.",
+   "why": [
+    "Helps stimulate skin repigmentation in vitiligo.",
+    "Protects pigment cells from oxidative stress.",
+    "Can be used with other treatments such as phototherapy.",
+    "Suitable for adults and children as directed by a doctor."
+   ],
+   "how": [
+    "Use twice a day, morning and evening.",
+    "Clean and dry the affected area.",
+    "Apply the gel to the white patches and about 1 cm onto the surrounding normal skin.",
+    "Massage gently until fully absorbed.",
+    "Short exposure to gentle sunlight, as directed by the doctor, helps stimulate pigmentation.",
+    "Use for at least 3 months to assess results, under a dermatologist's supervision."
+   ]
+  },
+  {
+   "id": "200",
+   "mkt": "A powerful evening concentrate that targets spots and their marks. TEEN DERM K Concentrate by ISISPHARMA.",
+   "why": [
+    "Reduces spots, blackheads and whiteheads.",
+    "Renews the skin's surface and fades acne marks.",
+    "Regulates oil and minimises the look of pores.",
+    "Ideal as a complementary treatment or a gentle alternative to harsh acne treatments."
+   ],
+   "how": [
+    "Use in the evening only, after washing and fully drying the face.",
+    "Apply a few drops to the whole face or to spots and blemishes.",
+    "Spread gently without rubbing hard, avoiding the eyes, lips and sides of the nose.",
+    "In the first weeks, use every other day so the skin can adjust.",
+    "Slight redness or peeling at first is normal.",
+    "Morning sunscreen is essential."
+   ]
+  },
+  {
+   "id": "201",
+   "mkt": "The power of azelaic acid for clearer skin and a more even tone. TEEN DERM A.Z by ISISPHARMA.",
+   "why": [
+    "Reduces inflamed and non-inflamed spots.",
+    "Fades the marks and dark spots that acne leaves.",
+    "Calms redness.",
+    "Gentle and suited to sensitive, acne-prone skin."
+   ],
+   "how": [
+    "Use once or twice a day on clean, dry skin.",
+    "Apply a thin layer to breakout-prone areas or dark acne marks.",
+    "Massage gently until absorbed.",
+    "A slight tingling in the first days is normal and fades gradually.",
+    "Use sunscreen in the morning.",
+    "Results start to show after 4–6 weeks."
+   ]
+  },
+  {
+   "id": "202",
+   "mkt": "Smart daily care for oily skin. TEEN DERM α-pure by ISISPHARMA purifies, moisturises and reduces shine.",
+   "why": [
+    "Reduces blemishes and mild spots.",
+    "Moisturises oily skin without heaviness.",
+    "Reduces shine and minimises the look of pores.",
+    "Suitable as a daily moisturiser for acne-prone skin."
+   ],
+   "how": [
+    "Use morning and evening after cleansing.",
+    "Apply a small amount to the whole face.",
+    "Spread gently until fully absorbed.",
+    "Can be used as a daily moisturiser under sunscreen in the morning.",
+    "Avoid the eye area.",
+    "Use regularly to keep the skin clear and prevent breakouts returning."
+   ]
+  },
+  {
+   "id": "203",
+   "mkt": "Professional peeling at home. GLYCO-A Medium Peeling by ISISPHARMA for renewed, radiant skin.",
+   "why": [
+    "Exfoliates dead skin and renews the skin's surface.",
+    "Fades pigmentation, acne marks and fine lines.",
+    "Minimises the look of pores and improves texture.",
+    "Gives a visible glow and freshness."
+   ],
+   "how": [
+    "Use in the evening only, on clean and completely dry skin.",
+    "For the first two weeks, use 2–3 times a week, then increase as the skin tolerates.",
+    "Apply a thin layer to the face, avoiding the eyes, lips and corners of the nose.",
+    "Leave on overnight.",
+    "Slight tingling is normal. Stop if there is strong burning or redness.",
+    "SPF 50+ sunscreen is essential every day. Do not use with other exfoliants or on irritated skin."
+   ]
+  },
+  {
+   "id": "204",
+   "mkt": "Maximum protection and calm for red, sensitive skin. RUBORIL Expert SPF 50+ by ISISPHARMA.",
+   "why": [
+    "Very high protection against UVA and UVB.",
+    "Reduces the look of redness and visible veins.",
+    "Suited to sensitive, irritated and rosacea-prone skin.",
+    "Shields sensitive skin from the heat and sun that worsen redness."
+   ],
+   "how": [
+    "Apply in the morning as the last step, after moisturiser.",
+    "Use a generous amount and spread evenly over the face and neck.",
+    "Apply 15–20 minutes before sun exposure.",
+    "Reapply every two hours outdoors, and after sweating or wiping the face.",
+    "Use daily to keep the skin calm and reduce flare-ups."
+   ]
+  },
+  {
+   "id": "205",
+   "mkt": "Goodbye to rough, cracked skin. URELIA 10 by ISISPHARMA with 10% urea for lasting smoothness.",
+   "why": [
+    "Deeply moisturises very dry skin.",
+    "Gently smooths roughness thanks to urea.",
+    "Softens cracked heels and rough elbows.",
+    "Keeps the skin moisturised for long hours."
+   ],
+   "how": [
+    "Use once or twice a day, ideally after a shower.",
+    "Apply to dry, rough areas: legs, arms, elbows, knees and heels.",
+    "Massage until fully absorbed.",
+    "For cracked heels: apply a thick layer in the evening and wear cotton socks.",
+    "Avoid open wounds and the eye area."
+   ]
+  },
+  {
+   "id": "206",
+   "mkt": "Instant comfort for atopic and very dry skin. SECALIA ATO Balm by ISISPHARMA, for adults and children.",
+   "why": [
+    "Repairs the skin barrier in atopic skin and eczema.",
+    "Reduces itching and tightness.",
+    "Moisturises deeply for a long time.",
+    "Safe and gentle for children and babies."
+   ],
+   "how": [
+    "Use once or twice a day on the whole body and face.",
+    "Apply right after a shower on slightly damp skin.",
+    "Spread gently without rubbing hard until absorbed.",
+    "Focus on itchy and very dry areas.",
+    "Suitable for babies, children and adults.",
+    "In active eczema, use alongside the treatment prescribed by a doctor."
+   ]
+  },
+  {
+   "id": "207",
+   "mkt": "Deep yet gentle cleansing every day. TEEN DERM Gel by ISISPHARMA, the base of the acne-prone skin routine.",
+   "why": [
+    "Deeply removes oil and impurities.",
+    "Purifies pores and reduces spots.",
+    "Does not dry or tighten the skin.",
+    "Suited to daily use for teens and adults."
+   ],
+   "how": [
+    "Use morning and evening.",
+    "Wet the skin with lukewarm water.",
+    "Rub a small amount between the hands into a lather.",
+    "Spread over the face in circles for one minute.",
+    "Rinse well and pat the skin dry.",
+    "Follow with the suitable treatment or moisturiser, then sunscreen in the morning."
+   ]
+  },
+  {
+   "id": "208",
+   "mkt": "Protection and colour in one step. UVEBLOCK SPF 50+ Tinted by ISISPHARMA protects and evens skin tone.",
+   "why": [
+    "High protection against UVA and UVB.",
+    "A light tint evens the skin and hides small flaws.",
+    "Protects against pigmentation, especially alongside brightening treatments.",
+    "Replaces foundation on ordinary days."
+   ],
+   "how": [
+    "Apply in the morning as the last step, after moisturiser.",
+    "Use enough to spread evenly over the face and neck.",
+    "Blend well at the jawline and hairline for a natural look.",
+    "Apply 15–20 minutes before going out.",
+    "Reapply every two hours in the sun."
+   ]
+  },
+  {
+   "id": "209",
+   "mkt": "Brighter, less tired-looking eyes. NEOTONE Eyes by ISISPHARMA for dark circles and puffiness.",
+   "why": [
+    "Lightens dark circles.",
+    "Reduces puffiness and a tired look.",
+    "Moisturises the delicate eye area.",
+    "Softens fine lines around the eyes."
+   ],
+   "how": [
+    "Use morning and evening after cleansing.",
+    "Take a rice-grain amount for each eye.",
+    "Dot it on the bone under the eye and on the fixed upper lid.",
+    "Pat with the ring finger from the inner to the outer corner until absorbed.",
+    "Avoid getting it in the eyes or too close to the lashes.",
+    "Results show after 4 weeks of regular use."
+   ]
+  },
+  {
+   "id": "210",
+   "mkt": "Effective, gentle brightening for sensitive skin. NEOTONE Sensitive by ISISPHARMA.",
+   "why": [
+    "Fades pigmentation and dark spots.",
+    "Gentle formula suited to sensitive skin.",
+    "Evens skin tone and adds radiance.",
+    "Suitable for long-term daily use."
+   ],
+   "how": [
+    "Use twice a day on clean, dry skin.",
+    "Apply a small amount to the whole face or to dark spots.",
+    "Massage gently until absorbed.",
+    "Follow with SPF 50+ sunscreen in the morning.",
+    "Avoid the eye area.",
+    "Results appear gradually after 6–8 weeks."
+   ]
+  },
+  {
+   "id": "211",
+   "mkt": "Pure, gentle mineral protection. UVEBLOCK SPF 50+ Mineral by ISISPHARMA for sensitive skin and children.",
+   "why": [
+    "A mineral filter that gently reflects the sun's rays.",
+    "High protection against UVA and UVB.",
+    "Suited to sensitive and irritated skin.",
+    "A safe choice after peels and laser."
+   ],
+   "how": [
+    "Apply in the morning as the last step, after moisturiser.",
+    "Use a generous amount on the face, neck and exposed areas.",
+    "Apply 15–20 minutes before going out.",
+    "Reapply every two hours, and after swimming or sweating.",
+    "Suitable for sensitive skin and after cosmetic procedures, as advised by a doctor."
+   ]
+  },
+  {
+   "id": "212",
+   "mkt": "A dry touch with no shine. UVEBLOCK SPF 30 Dry Touch by ISISPHARMA, light daily protection for oily skin.",
+   "why": [
+    "Dry, matte texture that leaves no shine.",
+    "Ideal for oily and combination skin.",
+    "Daily protection against UVA and UVB.",
+    "Make-up goes on easily over it."
+   ],
+   "how": [
+    "Apply in the morning after moisturiser, or straight onto oily skin.",
+    "Use enough to spread evenly over the face and neck.",
+    "Apply 15–20 minutes before going out.",
+    "Reapply every two hours in the sun.",
+    "Suited to everyday city use. For long or summer sun exposure, SPF 50+ is better."
+   ]
+  },
+  {
+   "id": "213",
+   "mkt": "For even, radiant skin. UNITONE 4 White by ISISPHARMA, advanced care against dark spots.",
+   "why": [
+    "Reduces the look of dark spots and pigmentation.",
+    "Evens skin tone.",
+    "Adds radiance and freshness.",
+    "Suits a daily brightening routine."
+   ],
+   "how": [
+    "Use once or twice a day on clean, dry skin.",
+    "Apply a small amount to the whole face, focusing on dark spots.",
+    "Massage gently until absorbed.",
+    "Follow with SPF 50+ sunscreen in the morning.",
+    "Avoid the eye area and lips.",
+    "Use for at least 8 weeks for a clear result."
+   ]
+  },
+  {
+   "id": "214",
+   "mkt": "Even body tone with expert care. NEOTONE Body by ISISPHARMA for dark areas.",
+   "why": [
+    "Lightens dark areas of the body.",
+    "Evens skin tone and reduces spots.",
+    "Moisturises and keeps the skin soft.",
+    "Formulated for body skin."
+   ],
+   "how": [
+    "Use once or twice a day on clean, dry skin.",
+    "Apply to dark areas: underarms, inner thighs, knees, elbows and neck.",
+    "Massage until fully absorbed.",
+    "Avoid applying right after hair removal or on irritated skin.",
+    "Protect exposed areas with sunscreen.",
+    "Results show after 4–8 weeks."
+   ]
+  },
+  {
+   "id": "215",
+   "mkt": "A concentrated evening serum that targets pigmentation deeply. NEOTONE Serum by ISISPHARMA.",
+   "why": [
+    "High concentration that targets stubborn spots and pigmentation.",
+    "Evens skin tone.",
+    "Light, fast-absorbing texture.",
+    "Gives a visible glow with continued use."
+   ],
+   "how": [
+    "Use in the evening on clean, dry skin.",
+    "Put 3–4 drops on the fingertips.",
+    "Spread over the whole face or only on spots, with light pats.",
+    "Let it absorb, then a moisturiser can follow.",
+    "SPF 50+ sunscreen is essential in the morning.",
+    "Continue for at least 8 weeks."
+   ]
+  },
+  {
+   "id": "300",
+   "mkt": "The intensive treatment for stubborn brown spots. Trio A Intensive Depigmenting by Noreva.",
+   "why": [
+    "Intensive treatment for brown spots and melasma.",
+    "Reduces deep, stubborn pigmentation.",
+    "Evens skin tone.",
+    "Suited as an evening treatment in a brightening routine."
+   ],
+   "how": [
+    "Use in the evening on clean, dry skin; twice a day if the skin tolerates it.",
+    "Apply a small amount directly to dark spots or to the whole face.",
+    "Massage gently until absorbed.",
+    "Avoid the eye area, lips and mucous membranes.",
+    "SPF 50+ sunscreen is essential every day during treatment.",
+    "Continue for 8–12 weeks for a clear result."
+   ]
+  },
+  {
+   "id": "301",
+   "mkt": "A light emulsion that brightens and moisturises every day. Trio D Depigmenting Emulsion by Noreva.",
+   "why": [
+    "Fades pigmentation and prevents new spots.",
+    "Light texture suited to normal and combination skin.",
+    "Moisturises and evens the tone.",
+    "Suited as a daily treatment or to maintain results."
+   ],
+   "how": [
+    "Use twice a day, morning and evening, on clean skin.",
+    "Apply a small amount to the whole face, focusing on spots.",
+    "Spread gently until absorbed.",
+    "Follow with sunscreen in the morning.",
+    "Avoid the eye area.",
+    "Suitable for continued use to keep results after intensive treatments."
+   ]
+  },
+  {
+   "id": "302",
+   "mkt": "An anti-dark-spot serum that restores your skin's clarity. Trio White XP Anti-Dark Spot by Noreva.",
+   "why": [
+    "Targets dark spots and pigmentation.",
+    "Evens skin tone and adds radiance.",
+    "Fast-absorbing serum texture.",
+    "Can be combined with an intensive night cream for a stronger result."
+   ],
+   "how": [
+    "Use twice a day, morning and evening.",
+    "Apply a few drops to clean, dry skin.",
+    "Spread over the whole face or on spots with light pats.",
+    "Follow with moisturiser, then sunscreen in the morning.",
+    "Avoid the eye area.",
+    "Continue for at least 8 weeks."
+   ]
+  },
+  {
+   "id": "303",
+   "mkt": "Intensive care for a flaky, irritated scalp. Psoriane Intensive Shampoo by Noreva.",
+   "why": [
+    "Removes thick scales from the scalp.",
+    "Soothes itching and irritation.",
+    "Suited to a scalp with psoriasis or severe dandruff.",
+    "Cleanses gently without drying the hair."
+   ],
+   "how": [
+    "Use 2–3 times a week.",
+    "Wet the hair and scalp well.",
+    "Apply a suitable amount to the scalp and massage gently with the fingertips into a lather.",
+    "Leave for 3–5 minutes to work on the scales.",
+    "Rinse well with lukewarm water.",
+    "In psoriasis, use alongside the treatment prescribed by a doctor."
+   ]
+  },
+  {
+   "id": "304",
+   "mkt": "Repairing hydration that soothes itching. Xerodiane AP+ by Noreva for very dry and atopic skin.",
+   "why": [
+    "Moisturises very dry skin for a long time.",
+    "Repairs the skin barrier.",
+    "Relieves itching and tightness.",
+    "Suited to atopic and eczema-prone skin."
+   ],
+   "how": [
+    "Use once or twice a day on the face and body.",
+    "Apply after a shower on slightly damp skin.",
+    "Spread gently until absorbed, focusing on dry and cracked areas.",
+    "Suitable for children and adults.",
+    "Keep using it even after the dryness improves, to stop it returning."
+   ]
+  },
+  {
+   "id": "400",
+   "mkt": "A refreshing daily cleanser for clean, clear skin. StarVille Facial Cleanser Gel by Parkville.",
+   "why": [
+    "Removes oil, dirt and make-up residue.",
+    "Purifies pores and reduces spots.",
+    "Leaves the skin fresh without tightness.",
+    "Suitable for daily use."
+   ],
+   "how": [
+    "Use morning and evening.",
+    "Wet the skin with lukewarm water.",
+    "Rub a small amount between the hands into a lather.",
+    "Spread over the face in circles for one minute.",
+    "Rinse well and pat the skin dry.",
+    "Follow with moisturiser, and sunscreen in the morning."
+   ]
+  },
+  {
+   "id": "401",
+   "mkt": "Work on your glow while you sleep. StarVille Whitening Gel Night Care by Parkville.",
+   "why": [
+    "Brightens the skin and reduces pigmentation overnight.",
+    "Evens skin tone.",
+    "Light, comfortable gel texture.",
+    "Works with the skin's natural night-time renewal."
+   ],
+   "how": [
+    "Use in the evening before bed on clean, dry skin.",
+    "Apply a small amount to the face and neck.",
+    "Massage gently until absorbed.",
+    "Leave on overnight and wash the face in the morning.",
+    "Sunscreen is essential during the day.",
+    "Use daily for 6–8 weeks for a clear result."
+   ]
+  },
+  {
+   "id": "402",
+   "mkt": "High protection in a light, fresh gel. BOBAI Sunscreen Gel SPF 50+ by Parkville.",
+   "why": [
+    "High protection against UVA and UVB.",
+    "Light gel texture that leaves no greasy feel.",
+    "Suited to oily and combination skin.",
+    "Protects against pigmentation and sunburn."
+   ],
+   "how": [
+    "Apply in the morning as the last step of the routine.",
+    "Use a generous amount on the face, neck and exposed areas.",
+    "Apply 15–20 minutes before going out.",
+    "Reapply every two hours, and after sweating or swimming.",
+    "Suitable for daily use, especially in summer."
+   ]
+  },
+  {
+   "id": "403",
+   "mkt": "Freshness and renewal every day. SHAAN Rejuvenation Cream by Parkville for skin full of vitality.",
+   "why": [
+    "Deeply moisturises the skin.",
+    "Improves elasticity and smoothness.",
+    "Softens the look of fine lines.",
+    "Gives the skin a younger, fresher look."
+   ],
+   "how": [
+    "Use morning and evening on clean, dry skin.",
+    "Apply a small amount to the face and neck.",
+    "Massage with upward strokes until absorbed.",
+    "Follow with sunscreen in the morning.",
+    "Use regularly to maintain skin elasticity."
+   ]
+  },
+  {
+   "id": "404",
+   "mkt": "A bar that brightens and cleanses at the same time. StarVille Whitening Care Soap by Parkville.",
+   "why": [
+    "Cleanses the skin and helps brighten it.",
+    "Gradually evens skin tone.",
+    "Suitable for the face and body.",
+    "An affordable choice for daily use."
+   ],
+   "how": [
+    "Use morning and evening on the face or body.",
+    "Wet the skin and rub the bar between the hands into a lather.",
+    "Spread the lather on the areas to brighten and massage for one minute.",
+    "The lather can stay on the skin for 1–2 minutes before rinsing.",
+    "Rinse well and dry the skin.",
+    "Follow with a moisturiser or brightening cream."
+   ]
+  },
+  {
+   "id": "405",
+   "mkt": "Gentle cleansing that respects dry and sensitive skin. SHAAN Facial Cleanser by Parkville.",
+   "why": [
+    "Cleanses gently without stripping natural oils.",
+    "Does not cause tightness or dryness.",
+    "Suited to dry and sensitive skin.",
+    "Protects the skin barrier."
+   ],
+   "how": [
+    "Use morning and evening.",
+    "Wet the skin with lukewarm, not hot, water.",
+    "Massage a small amount onto the face in gentle circles.",
+    "Rinse well and pat the skin dry without rubbing.",
+    "Follow right away with a repairing moisturiser such as SHAAN CICA."
+   ]
+  },
+  {
+   "id": "406",
+   "mkt": "Underarm confidence every day. StarVille Whitening Roll-On by Parkville brightens and protects.",
+   "why": [
+    "Gradually lightens dark underarms.",
+    "Reduces odour and leaves a fresh feel.",
+    "Easy to use daily.",
+    "Suitable for women and men."
+   ],
+   "how": [
+    "Use once a day in the morning on clean, completely dry skin.",
+    "Roll 2–3 times under each arm.",
+    "Let it dry before dressing.",
+    "Do not use right after shaving or hair removal; wait 24 hours.",
+    "Results show after 3–4 weeks of regular use."
+   ]
+  },
+  {
+   "id": "407",
+   "mkt": "The simple daily solution for acne-prone skin. StarVille Acne-Prone Skin Soap by Parkville.",
+   "why": [
+    "Removes excess oil.",
+    "Reduces spots and blemishes.",
+    "Suitable for the face, back and chest.",
+    "An affordable price for daily use."
+   ],
+   "how": [
+    "Use morning and evening.",
+    "Wet the skin and rub the bar between the hands into a lather.",
+    "Spread the lather on the face or back and massage for one minute.",
+    "Rinse well and pat the skin dry.",
+    "Follow with a light, oil-free moisturiser.",
+    "Keep the bar dry between uses."
+   ]
+  },
+  {
+   "id": "408",
+   "mkt": "A refreshed look with no dark circles or puffiness. StarVille Eye Contour Gel by Parkville.",
+   "why": [
+    "Lightens dark circles.",
+    "Reduces puffiness and a tired look.",
+    "Fresh, light gel texture.",
+    "Moisturises the delicate eye area."
+   ],
+   "how": [
+    "Use morning and evening after cleansing.",
+    "Take a rice-grain amount for each eye.",
+    "Dot it under the eye and on the brow bone.",
+    "Pat with the ring finger from the inside outwards until absorbed.",
+    "Keeping it in the fridge adds a cooling effect for morning puffiness.",
+    "Avoid getting it in the eyes."
+   ]
+  },
+  {
+   "id": "409",
+   "mkt": "Brighter, more even skin day after day. StarVille Whitening Cream by Parkville.",
+   "why": [
+    "Brightens the skin and evens its tone.",
+    "Reduces spots and pigmentation.",
+    "Moisturises the skin.",
+    "Suitable for the face and neck."
+   ],
+   "how": [
+    "Use twice a day, morning and evening, on clean, dry skin.",
+    "Apply a small amount to the face and neck.",
+    "Massage gently until absorbed.",
+    "Follow with sunscreen in the morning.",
+    "Avoid the eye area.",
+    "Results show after 4–8 weeks."
+   ]
+  },
+  {
+   "id": "410",
+   "mkt": "A rich foam that cleanses and brightens from the first step. StarVille Whitening Cleanser Foam by Parkville.",
+   "why": [
+    "Cleanses deeply and removes impurities.",
+    "Helps brighten the skin and even its tone.",
+    "Prepares the skin to absorb brightening creams better.",
+    "A rich, refreshing foam."
+   ],
+   "how": [
+    "Use morning and evening.",
+    "Wet the skin with lukewarm water.",
+    "Rub a small amount between the hands into a thick lather.",
+    "Massage onto the face in circles for one minute.",
+    "Rinse well and dry the skin.",
+    "Follow with brightening cream and sunscreen."
+   ]
+  },
+  {
+   "id": "411",
+   "mkt": "The power of cica to calm and repair tired skin. SHAAN CICA Cream by Parkville.",
+   "why": [
+    "Quickly calms redness and irritation.",
+    "Repairs a damaged skin barrier.",
+    "Moisturises dry and sensitive skin.",
+    "Suitable after cosmetic procedures."
+   ],
+   "how": [
+    "Use twice a day on clean, dry skin.",
+    "Apply a suitable amount to the face or irritated areas.",
+    "Spread gently with pats until absorbed.",
+    "Ideal after peeling, shaving or sun exposure.",
+    "Can be applied in a thicker layer in the evening as an overnight repair mask."
+   ]
+  },
+  {
+   "id": "500",
+   "mkt": "Your step towards a slimmer you, with a balanced healthy diet. Smart Keto Weight Loss 800mg.",
+   "why": [
+    "Supports metabolism and fat burning.",
+    "Helps control appetite.",
+    "Supports a low-carb diet.",
+    "Easy to use daily."
+   ],
+   "how": [
+    "Take the dose recommended on the pack (usually one to two capsules a day).",
+    "Swallow with a full glass of water, ideally before or with the main meal, as the pack says.",
+    "Drink 2–3 litres of water a day while using it.",
+    "Use with a balanced diet and regular exercise for results.",
+    "Do not exceed the recommended dose.",
+    "Not for use in pregnancy or breastfeeding, under 18, or with heart disease, high blood pressure or diabetes, unless a doctor advises."
+   ]
+  },
+  {
+   "id": "501",
+   "mkt": "Extra support for your slimming journey. Active Slim Weight Loss Forte.",
+   "why": [
+    "Supports fat burning.",
+    "Helps reduce appetite.",
+    "Gives an energy boost while dieting.",
+    "An easy daily supplement."
+   ],
+   "how": [
+    "Take the dose recommended on the pack (usually one to two capsules a day).",
+    "Swallow with a full glass of water before or with a meal, as the pack says.",
+    "Drink plenty of water throughout the day.",
+    "Use with a healthy diet and exercise.",
+    "Do not exceed the dose, and do not take it right before bed.",
+    "Not for use in pregnancy or breastfeeding, under 18, or with heart disease or high blood pressure, unless a doctor advises."
+   ]
+  },
+  {
+   "id": "502",
+   "mkt": "For a healthy weight and a look full of vitality. Keto Full Fat Ginseng 1500mg.",
+   "why": [
+    "Helps increase appetite.",
+    "Supports gradual weight gain.",
+    "Contains ginseng to support energy and vitality.",
+    "Helps give a fuller, fresher look."
+   ],
+   "how": [
+    "Take the dose recommended on the pack (usually one to two capsules a day).",
+    "Swallow with a glass of water after meals.",
+    "Eat regular, protein-rich meals while using it.",
+    "Use regularly to notice the difference.",
+    "Not for use in pregnancy or breastfeeding, under 18, or with chronic illness, unless a doctor advises."
+   ]
+  },
+  {
+   "id": "503",
+   "mkt": "The easier way to your ideal weight. HYDROXYCUT Weight Gainer.",
+   "why": [
+    "Helps increase appetite.",
+    "Supports healthy weight gain.",
+    "Gives more energy during the day.",
+    "Suited to people with a slim build."
+   ],
+   "how": [
+    "Take the dose recommended on the pack (usually one to two capsules a day).",
+    "Swallow with a glass of water after meals.",
+    "Split food into 4–5 meals a day, focusing on protein.",
+    "Resistance training helps turn the gain into muscle.",
+    "Not for use in pregnancy or breastfeeding, under 18, or with chronic illness, unless a doctor advises."
+   ]
+  },
+  {
+   "id": "504",
+   "mkt": "For a fuller, fresher face. Keto Fat Face Ginseng 1500mg.",
+   "why": [
+    "Helps fill out the face and give it a healthy look.",
+    "Increases appetite and supports weight gain.",
+    "Ginseng supports energy and vitality.",
+    "Easy to use daily."
+   ],
+   "how": [
+    "Take the dose recommended on the pack (usually one to two capsules a day).",
+    "Swallow with a glass of water after meals.",
+    "Keep to regular, balanced meals.",
+    "Drink plenty of water to keep the skin fresh.",
+    "Not for use in pregnancy or breastfeeding, under 18, or with chronic illness, unless a doctor advises."
+   ]
+  },
+  {
+   "id": "505",
+   "mkt": "A complete morning and evening system for a fuller face. Hydroxycut Fat Face AM/PM.",
+   "why": [
+    "Helps fill out the face.",
+    "A split morning and evening system for support all day.",
+    "Supports appetite and weight gain.",
+    "Easy to organise and stick to."
+   ],
+   "how": [
+    "The pack contains a morning (AM) dose and an evening (PM) dose. Take each at its time as instructed.",
+    "Swallow the capsules with a glass of water after breakfast (AM) and after dinner (PM).",
+    "Keep to regular, protein-rich meals.",
+    "Keep taking it regularly without skipping doses.",
+    "Not for use in pregnancy or breastfeeding, under 18, or with chronic illness, unless a doctor advises."
+   ]
+  }
+ ]
+}
