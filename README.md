@@ -21,8 +21,8 @@
 | واتساب | +964 774 699 0111 — `https://wa.me/message/CATQPRDYIF6KK1` (الرقم الخام في الكود: `9647746990111`) |
 | إنستغرام | `@timcoiq` — `https://www.instagram.com/timcoiq` |
 | فيسبوك (اسم الصفحة واليوزر) | تيمكو — `@timcoiq` |
-| تيك توك | `@timcoiq` |
 | فيسبوك | `https://www.facebook.com/share/1E6rN7bcDy/?mibextid=wwXIfr` |
+| تيك توك | `@timcoiq` |
 
 ---
 
