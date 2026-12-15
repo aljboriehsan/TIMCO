@@ -232,7 +232,7 @@
 Timco-Project/
 ├── README.md                  ← هذا الملف
 ├── .gitignore                ← يستثني video/*/out
-├── video/                    ← إعلانات الفيديو: render.mjs + مجلد لكل إعلان، وbrand-intro (Remotion)
+├── video/                    ← إعلانات الفيديو: render.mjs + مجلد لكل إعلان، وbrand-intro وsocial (Remotion)
 ├── audio/                    ← الموسيقى المرخصة (music/) وتسجيلات الفويس أوفر (vo/)
 ├── brand/
 │   ├── brand.json             ← الألوان والخطوط والتواصل بصيغة آلية
@@ -348,6 +348,28 @@ Timco-Project/
   - `npx remotion studio` للمعاينة.
   - `npx remotion render BrandIntro out/brand-intro.mp4 --crf=18` للتصدير.
   - في البيئة السحابية أضف `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`، لأن تنزيل متصفح Remotion محجوب.
+
+### محتوى التواصل (`video/social/`)
+
+مشروع Remotion واحد للريلز والبوستات، بالخطوط والألوان نفسها.
+
+- **المنتجات المرشّحة (10):** 201، 207، 211، 209، 210، 401، 411، 405، والبكجان 220 و440.
+- **الريلز** (1080×1920، موسيقى فقط بلا فويس أوفر) في `src/reels/`:
+
+| الملف | الفكرة | المدة | الموسيقى |
+|---|---|---|---|
+| `R1-Routine-220` | روتين بكج Teen Derm صباحاً ومساءً، ثم السعر | 16 ث | corporate-01 |
+| `R2-Spotlight-201` | TEEN DERM A.Z داخل مداري الشعار، وفوائده تُرسم منه | 15 ث | calm-ambient-02 |
+| `R3-Skin-Guide` | "لكل بشرة عنايتها": 405 و411 و209 و210 على ألواح ملوّنة | 15 ث | corporate-02 |
+| `R4-Night-401` | روتين الليل تحت سماء نجوم مع StarVille Night Care | 15 ث | spa-01 |
+| `R5-Sun-211` | الشمس والأشعة ترتد عن درع حول UVEBLOCK، ثم طريقة الاستخدام | 15 ث | calm-ambient-01 |
+
+- **البوستات** (1080×1350) في `src/posts/`:
+  - `Studio.tsx`: قالب الاستوديو مبنياً بالكود بدقة كاملة، للمنتجات 201 و207 و211 و209 و401 و411. لا يوجد شعار لـ Parkville، فاسم العلامة (StarVille أو SHAAN) مكتوب نصاً أعلى اليسار.
+  - `Identity.tsx`: بكج 220، وبكج 440، وبوست الهوية، وبوست طريقة الطلب.
+- **النتائج الجاهزة** في `exports/reels/` و`exports/posts/`.
+- **التصدير:** `npx remotion render <الاسم> out/<الاسم>.mp4 --crf=18` للريل، و`npx remotion still <الاسم> out/<الاسم>.jpg --jpeg-quality=95` للبوست. وفي البيئة السحابية يُضاف `--browser-executable` كما في فيديو التعريف.
+- **مقاطع الموسيقى** في `public/audio/` مقصوصة من `audio/music/` بطول الريل، مع تلاشٍ في النهاية ومستوى -14 LUFS.
 
 ### الصوت (`audio/`)
 
