@@ -16,7 +16,7 @@
     "card": "#FFFFFF",
     "logo_blue_sampled": "#1C5888",
     "logo_green_sampled": "#58A860",
-    "source": "CSS variables in website/index.html; logo colors sampled from brand/logo/logo-horizontal-en.jpg"
+    "source": "CSS variables in website/index.html; logo colors sampled from the timco logo image"
   },
   "fonts": {
     "arabic": "Cairo (400-800)",
@@ -31,20 +31,20 @@
     "whatsapp_number_raw": "9647746990111",
     "instagram": "https://www.instagram.com/timcoiq",
     "instagram_handle": "@timcoiq",
-    "facebook": "https://www.facebook.com/share/1E6rN7bcDy/?mibextid=wwXIfr"
+    "facebook": "https://www.facebook.com/share/1E6rN7bcDy/?mibextid=wwXIfr",
+    "facebook_handle": "@timcoiq",
+    "facebook_page_name": "تيمكو"
   },
   "logos": [
-    "brand/logo/logo-from-website.jpg",
-    "brand/logo/logo-horizontal-ar-transparent.png",
-    "brand/logo/logo-horizontal-ar.jpg",
-    "brand/logo/logo-horizontal-en-square.png",
     "brand/logo/logo-horizontal-en-transparent.png",
-    "brand/logo/logo-horizontal-en.jpg",
-    "brand/logo/logo-horizontal-white-on-black.png",
-    "brand/logo/logo-stacked-en.png",
-    "brand/logo/logo-stacked-white-on-black.png",
-    "brand/logo/logo-symbol-small.png",
+    "brand/logo/logo-horizontal-ar-transparent.png",
     "brand/logo/logo-symbol-transparent.png",
-    "brand/logo/logo-symbol.jpg"
-  ]
+    "brand/logo/logo-horizontal-white-on-black.png"
+  ],
+  "partner_logos": {
+    "ACM": "brand/partner-logos/acm.svg",
+    "ISISPHARMA": "brand/partner-logos/isispharma.svg",
+    "Noreva": "brand/partner-logos/noreva.svg",
+    "note": "SVG traced from the *_original.png files with potrace; fill colors sampled from the originals (ACM #5D6A72, ISISPHARMA #1B1C20, Noreva #60605E)."
+  }
 }
