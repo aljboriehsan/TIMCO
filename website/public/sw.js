@@ -1,9 +1,9 @@
 // timco service worker: works offline after the first visit and loads repeat visits faster.
 // Pages: network first (always fresh when online). Images and assets: cache first.
-const CACHE = 'timco-ab177b7a';
+const CACHE = 'timco-3e09ebd5';
 // Keep only real answers: a web page in place of a script or an image must never be stored
 const good = (res, page) => res.ok && (page || !/text\/html/.test(res.headers.get('content-type') || ''));
-const PRECACHE = ['/', '/assets/site.css?v=1d6bf0d0', '/assets/app.js?v=761c9901', '/assets/data.js?v=6d3f3d9c',
+const PRECACHE = ['/', '/assets/site.css?v=a9eec41c', '/assets/app.js?v=761c9901', '/assets/data.js?v=6d3f3d9c',
   '/img/site/logo.webp', '/icons/icon-192.png'];
 
 self.addEventListener('install', e => {

@@ -451,6 +451,7 @@ _آخر تحديث لهذا الدليل: 14 ديسمبر 2026._
 - `website/src/`: القوالب (`index.html` و`product.html` و`404.html` و`partials/`) والبيانات `site-data.json`. **لا تعدّل `index.html` أو `p/*.html` داخل `public/` يدوياً**، فهي تُولَّد.
 - `website/public/assets/`: التنسيق `site.css` والبرنامج `app.js` (السلة واللغة والبحث)، ويُعدَّلان يدوياً. أما `data.js` فيُولَّد.
 - `website/public/p/{id}.html`: صفحة لكل منتج وبكج، ورابطها `https://timcoiq.com/p/{id}`. الاستثناء: المنتج 404 ملفه `item-404.html`، لأن Cloudflare يحجز اسم `404.html` لصفحة "غير موجود"، والملف `_redirects` يبقي رابطه `/p/404`.
+- الصفحات كاملة بلا JavaScript: `build.py` يكتب البطاقات بصورها وأسعارها وزر واتساب (`card_html`)، ويجب أن تطابق `cardHTML` في `app.js`. وإن فشل تحميل البرنامج، يعيد `src/partials/scripts.html` المحاولة ثلاث مرات.
 - `website/public/og/{id}.jpg`: صورة المشاركة لكل منتج، وفيها الاسم والسعر.
 
 | الأمر (من جذر المستودع) | ما يفعله |

@@ -165,7 +165,7 @@ def card_html(it, items):
 
 
 def wa_order(it):
-    return f'https://wa.me/{WA}?text=' + urllib.parse.quote(f'مرحباً تيمكو، أريد طلب: {it["name"]} (#{it["id"]})')
+    return f'https://wa.me/{WA}?text=' + urllib.parse.quote(f'مرحباً تيمكو، أريد طلب: {it["name"]} (#{it["id"]})', safe="!'()*")
 
 
 def related(it, items):
