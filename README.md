@@ -23,6 +23,7 @@
 | فيسبوك (اسم الصفحة واليوزر) | تيمكو — `@timcoiq` |
 | فيسبوك | `https://www.facebook.com/share/1E6rN7bcDy/?mibextid=wwXIfr` |
 | تيك توك | `@timcoiq` |
+| البريد الرسمي | `iqtimco@gmail.com` (Gmail يتجاهل النقطة، فهو نفسه `iq.timco@gmail.com`). حساب Cloudflare مسجّل به. |
 
 ---
 
