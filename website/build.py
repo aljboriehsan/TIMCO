@@ -237,7 +237,10 @@ def main(render_og=False):
             'SECTION_LABEL': 'البكجات' if is_pkg else 'المنتجات',
             'NAME': esc(name), 'COLOR': CAT_COLOR.get(it['category_ar'], '#1F5C8B'), 'VISUAL': visual,
             'CATEGORY': esc(it['category_ar']), 'COMPANY': esc(it['company']), 'MKT': esc(it['mkt_ar']),
-            'PRICE': fmt(it['price']), 'WA': f'https://wa.me/{WA}?text=' + urllib.parse.quote(
+            'PRICE': fmt(it['price']),
+            'OFF': (f'<del>{fmt(it["price_before"])}</del><span class="off">خصم {fmt(it["price_before"] - it["price"])} د.ع</span>'
+                    if it.get('price_before') else ''),
+            'WA': f'https://wa.me/{WA}?text=' + urllib.parse.quote(
                 f'مرحباً تيمكو، أريد طلب: {name} (#{pid})'),
             'WA_ICON': ICON_WA, 'I_CHECK': ICON_CHECK, 'DETAILS': details,
             'RELATED_TITLE': 'منتجات البكج' if is_pkg else 'قد يهمك أيضاً',

@@ -52,7 +52,7 @@ const UI = {
     packages_h2: 'البكجات', packages_p: 'مجموعات عناية متكاملة مصممة حسب الاستخدام، بسعر أفضل من شراء كل منتج على حدة.',
     search_ph: 'ابحث عن منتج...', all_cats: 'كل الأقسام', all_brands: 'كل الشركات',
     why_label: 'سبب الاستخدام', how_label: 'طريقة الاستخدام', details_label: 'التفاصيل',
-    order_btn: 'اطلب عبر واتساب', add_btn: 'أضف إلى السلة', added_btn: 'في السلة', price_unit: 'د.ع',
+    order_btn: 'اطلب عبر واتساب', add_btn: 'أضف إلى السلة', added_btn: 'في السلة', price_unit: 'د.ع', off: n => `خصم ${n} د.ع`,
     includes_label: 'يحتوي على', photo_pending: 'الصورة قريباً', no_results: 'لا توجد نتائج مطابقة.',
     footer_about: 'تيمكو لمستلزمات العناية بالبشرة والمكملات: منتجات أصلية مختارة بعناية من شركات عالمية موثوقة، مع توصيل لكل المحافظات والدفع عند الاستلام.',
     footer_contact_h: 'تواصل معنا', footer_links_h: 'روابط',
@@ -85,7 +85,7 @@ const UI = {
     packages_h2: 'Packages', packages_p: 'Complete care routines bundled by need, priced better than buying each product separately.',
     search_ph: 'Search for a product...', all_cats: 'All categories', all_brands: 'All brands',
     why_label: "Why it's used", how_label: 'How to use', details_label: 'Details',
-    order_btn: 'Order on WhatsApp', add_btn: 'Add to cart', added_btn: 'In cart', price_unit: 'IQD',
+    order_btn: 'Order on WhatsApp', add_btn: 'Add to cart', added_btn: 'In cart', price_unit: 'IQD', off: n => `${n} IQD off`,
     includes_label: 'Includes', photo_pending: 'Photo coming soon', no_results: 'No matching results.',
     footer_about: 'Timco skincare & supplements: original products carefully curated from trusted international brands, with delivery to every province and cash on delivery.',
     footer_contact_h: 'Contact', footer_links_h: 'Links',
@@ -266,6 +266,8 @@ function toast(msg, action, fn) {
 }
 
 /* ---------- cards ---------- */
+const wasHTML = it => it.price_before ? `<del>${fmt(it.price_before)}</del>` : '';
+const offHTML = it => it.price_before ? `<span class="off">${t().off(fmt(it.price_before - it.price))}</span>` : '';
 function cardHTML(it) {
   const T = t(), vis = catVisual(it.category_ar), name = nameOf(it);
   const cat = LANG === 'ar' ? it.category_ar : it.category_en;
@@ -292,7 +294,7 @@ function cardHTML(it) {
       <h3><a href="/p/${it.id}">${esc(name)}</a></h3>
       <p class="tagline">${esc(mkt)}</p>
       ${extra}
-      <div class="price-row"><div class="price">${fmt(it.price)}<small>${T.price_unit}</small></div></div>
+      <div class="price-row"><div class="price">${fmt(it.price)}<small>${T.price_unit}</small>${wasHTML(it)}</div>${offHTML(it)}</div>
       <div class="card-actions">
         <button class="add-btn" type="button" data-add="${it.id}"></button>
         <a class="wa-icon-btn" target="_blank" rel="noopener" aria-label="${T.order_btn}" title="${T.order_btn}" href="${waLink(T.wa_one(name, it.id))}">${ICON.wa}</a>
@@ -373,6 +375,7 @@ function renderProductPage() {
     set('#pdHow', `<p>${(LANG === 'ar' ? it.how_ar : it.how_en).replace(/\n/g, '<br>')}</p>`);
   }
   set('#crumbName', esc(name));
+  set('#pdOff', wasHTML(it) + offHTML(it));
   const order = $('#pdOrder'); if (order) order.href = waLink(T.wa_one(name, it.id));
   const add = $('#pdAdd'); if (add) bindAdd(add.parentNode);
   // related: items of a package, packages containing the product, same category

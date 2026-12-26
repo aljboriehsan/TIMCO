@@ -4,7 +4,8 @@
   usage steps, from data/marketing-content.json and
   data/marketing-content-en.json. Reasons become a bullet list, steps a
   numbered list.
-- Prices and categories: from data/products.json and data/packages.json.
+- Prices and categories: from data/products.json and data/packages.json. A
+  package with "price_before" shows its discount; delete that key to end it.
 - Images: the best available source (images/products-hq/{id}.*, else
   images/products/{id}.jpg), written to website/public/img/p/{id}-400.webp and
   {id}-800.webp (never enlarged).
@@ -71,6 +72,9 @@ def main():
         src = pkgs.get(str(k['id']))
         if src:
             k['price'] = int(src.get('price', k['price']))
+            k.pop('price_before', None)
+            if int(src.get('price_before') or 0) > k['price']:  # shown crossed out, with the discount
+                k['price_before'] = int(src['price_before'])
             k['category_ar'], k['category_en'] = src['category_ar'], src['category_en']
 
     images = 0

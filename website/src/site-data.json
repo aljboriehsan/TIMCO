@@ -903,7 +903,8 @@
    "mkt_en": "The ideal routine for oily skin.. the Sébionex package from ACM to control shine, clear blackheads, and double protection.",
    "image": true,
    "img_w": 1024,
-   "img_h": 1024
+   "img_h": 1024,
+   "price_before": 86000
   },
   {
    "id": 111,
@@ -924,7 +925,8 @@
    "mkt_en": "Superior care and double brightening for face and body with ACM's exclusive Dépiwhite package.. for radiant, even-toned skin.",
    "image": true,
    "img_w": 1024,
-   "img_h": 1024
+   "img_h": 1024,
+   "price_before": 89000
   },
   {
    "id": 112,
@@ -945,7 +947,8 @@
    "mkt_en": "Stop hair loss and get rid of dandruff for good.. ACM's comprehensive Novophane package to restore your hair's density and vitality.",
    "image": true,
    "img_w": 1024,
-   "img_h": 1024
+   "img_h": 1024,
+   "price_before": 81000
   },
   {
    "id": 113,
@@ -965,7 +968,8 @@
    "mkt_en": "The perfect coverage and effective treatment for vitiligo in one set.. ACM's dual camouflage-and-treatment package.",
    "image": true,
    "img_w": 1024,
-   "img_h": 1024
+   "img_h": 1024,
+   "price_before": 108000
   },
   {
    "id": 220,
@@ -986,7 +990,8 @@
    "mkt_en": "Get rid of teen acne and its annoying marks in simple steps.. ISISPHARMA's complete Teen Derm package for clear, flawless skin.",
    "image": true,
    "img_w": 1024,
-   "img_h": 1024
+   "img_h": 1024,
+   "price_before": 81000
   },
   {
    "id": 221,
@@ -1007,7 +1012,8 @@
    "mkt_en": "Say goodbye to pigmentation and dark circles.. ISISPHARMA's advanced Neotone package to even out your skin tone and radiance.",
    "image": true,
    "img_w": 1024,
-   "img_h": 1024
+   "img_h": 1024,
+   "price_before": 76000
   },
   {
    "id": 330,
@@ -1027,7 +1033,8 @@
    "mkt_en": "The intensive, effective solution to eliminate stubborn dark spots.. the Noreva package to brighten and renew your skin.",
    "image": true,
    "img_w": 1024,
-   "img_h": 1024
+   "img_h": 1024,
+   "price_before": 64000
   },
   {
    "id": 440,
@@ -1048,7 +1055,8 @@
    "mkt_en": "An unmatched glow and a face free of pigmentation and dark circles.. the complete StarVille package for the perfect daily brightening routine.",
    "image": true,
    "img_w": 1024,
-   "img_h": 1024
+   "img_h": 1024,
+   "price_before": 87000
   },
   {
    "id": 441,
@@ -1069,7 +1077,8 @@
    "mkt_en": "Calm and deep hydration for your sensitive, dry skin.. the daily care package to restore the skin barrier and protect it from redness.",
    "image": true,
    "img_w": 1024,
-   "img_h": 1024
+   "img_h": 1024,
+   "price_before": 83000
   }
  ]
 }
