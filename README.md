@@ -23,6 +23,8 @@
 | فيسبوك (اسم الصفحة واليوزر) | تيمكو — `@timcoiq` |
 | فيسبوك | `https://www.facebook.com/share/1E6rN7bcDy/?mibextid=wwXIfr` |
 | تيك توك | `@timcoiq` |
+| البريد الرسمي | `iqtimco@gmail.com` (Gmail يتجاهل النقطة، فهو نفسه `iq.timco@gmail.com`). حساب Cloudflare مسجّل به. |
+| الموقع الرسمي | https://timcoiq.com (النطاق من GoDaddy، والموقع على Cloudflare Pages، المشروع `timco`). |
 
 ---
 
@@ -422,7 +424,10 @@ _آخر تحديث لهذا الدليل: 14 ديسمبر 2026._
 ## نشر الموقع (Cloudflare Pages)
 
 - **المشروع:** `timco` في حساب Cloudflare الخاص بتيمكو، والفرع الإنتاجي `main`.
-- **الرابط:** https://timco.pages.dev ، والدومين الخاص يُضاف لاحقاً من Custom domains في المشروع.
+- **العنوان الرسمي:** https://timcoiq.com (و https://www.timcoiq.com يعرض الموقع نفسه بلا تحويل). الرابط الاحتياطي: https://timco.pages.dev
+- **النطاق:** رُبط في 26 ديسمبر 2026. الـ Nameservers في GoDaddy هي `dan.ns.cloudflare.com` و`serenity.ns.cloudflare.com`، فسجلات DNS تُدار من Cloudflare فقط. السجلان `timcoiq.com` و`www` من نوع CNAME إلى `timco.pages.dev`، والشهادة تُجدَّد تلقائياً.
+- **لا يوجد بريد على النطاق:** لا توجد سجلات MX بعد.
+- **التحديث يدوي:** المشروع غير مربوط بالمستودع، فالدمج في `main` لا يحدّث الموقع. يُنشر من جديد بـ wrangler كما في الأسفل، أو من Create deployment.
 - **التحديث:** يُنشر محتوى مجلد `website/` فقط. انسخه إلى مجلد مؤقت خارج المستودع ثم شغّل:
   `npx wrangler@4 pages deploy <المجلد> --project-name timco --branch main`
   - يحتاج متغيري `CLOUDFLARE_API_TOKEN` (مفتاح بصلاحية Cloudflare Pages ← Edit) و`CLOUDFLARE_ACCOUNT_ID`.
