@@ -1,4 +1,5 @@
 video/*/out/
 node_modules/
 website/preview.html
+website/preview-web/
 website/.og-jobs.json

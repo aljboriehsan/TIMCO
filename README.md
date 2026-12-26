@@ -171,17 +171,21 @@
 
 | # | البكج | المنتجات | السعر (د.ع) | مجموع المنتجات | التوفير |
 |---|---|---|---|---|---|
-| 110 | بكج ACM المتخصص للبشرة الدهنية والتخلص من الحبوب (Sébionex) | 105 Sébionex Gel Nettoyant، 106 Sébionex Trio، 108 Medisun SPF 50+ | 86,000 | 88,000 | 2,000 |
-| 111 | بكج ACM لتفتيح الوجه والجسم (Dépiwhite) | 101 Dépiwhite Activegel، 109 Dépiwhite Lait Corporel، 108 Medisun SPF 50+ | 89,000 | 91,000 | 2,000 |
-| 112 | بكج ACM الشامل للعناية بالشعر والقشرة (Novophane) | 107 Novophane.DS، 103 Novophane Capsules، 120 Novophane Reactional | 81,000 | 81,000 | 0 |
-| 113 | بكج ACM المتخصص للعناية بالبهاق والتمويه الجمالي | 122 Vitix Regulating Gel، 121 Viticolor Skin Camouflage Gel | 108,000 | 108,000 | 0 |
-| 220 | بكج ISISPHARMA المتكامل لعلاج حب الشباب (Teen Derm) | 207 TEEN DERM Gel، 200 TEEN DERM K CONCENTRATE، 211 UVEBLOCK SPF 50+ Mineral | 81,000 | 82,000 | 1,000 |
-| 221 | بكج ISISPHARMA المتقدم لعلاج التصبغات وتوحيد لون البشرة (Neotone) | 215 NEOTONE Serum، 209 NEOTONE Eyes، 208 UVEBLOCK SPF 50+ Tinted | 76,000 | 76,000 | 0 |
-| 330 | بكج Noreva المكثف للعناية بالبقع الداكنة | 300 Trio A Intensive Depigmenting، 302 Trio White XP Anti-Dark Spot | 64,000 | 64,000 | 0 |
-| 440 | بكج StarVille (Parkville) لتفتيح وتوحيد لون الوجه | 410 StarVille Whitening Cleanser Foam، 409 StarVille Whitening CREAM، 408 StarVille Eye Contour GEL | 87,000 | 88,000 | 1,000 |
-| 441 | بكج العناية بالبشرة الجافة والحساسة وترميم حاجز البشرة | 405 SHAAN Facial Cleanser، 411 SHAAN CICA CREAM، 204 RUBORIL Expert SPF 50+ | 83,000 | 83,000 | 0 |
+| 110 | بكج ACM المتخصص للبشرة الدهنية والتخلص من الحبوب (Sébionex) | 105 Sébionex Gel Nettoyant، 106 Sébionex Trio، 108 Medisun SPF 50+ | 82,000 | 88,000 | 6,000 |
+| 111 | بكج ACM لتفتيح الوجه والجسم (Dépiwhite) | 101 Dépiwhite Activegel، 109 Dépiwhite Lait Corporel، 108 Medisun SPF 50+ | 85,000 | 91,000 | 6,000 |
+| 112 | بكج ACM الشامل للعناية بالشعر والقشرة (Novophane) | 107 Novophane.DS، 103 Novophane Capsules، 120 Novophane Reactional | 77,000 | 81,000 | 4,000 |
+| 113 | بكج ACM المتخصص للعناية بالبهاق والتمويه الجمالي | 122 Vitix Regulating Gel، 121 Viticolor Skin Camouflage Gel | 103,000 | 108,000 | 5,000 |
+| 220 | بكج ISISPHARMA المتكامل لعلاج حب الشباب (Teen Derm) | 207 TEEN DERM Gel، 200 TEEN DERM K CONCENTRATE، 211 UVEBLOCK SPF 50+ Mineral | 77,000 | 82,000 | 5,000 |
+| 221 | بكج ISISPHARMA المتقدم لعلاج التصبغات وتوحيد لون البشرة (Neotone) | 215 NEOTONE Serum، 209 NEOTONE Eyes، 208 UVEBLOCK SPF 50+ Tinted | 72,000 | 76,000 | 4,000 |
+| 330 | بكج Noreva المكثف للعناية بالبقع الداكنة | 300 Trio A Intensive Depigmenting، 302 Trio White XP Anti-Dark Spot | 61,000 | 64,000 | 3,000 |
+| 440 | بكج StarVille (Parkville) لتفتيح وتوحيد لون الوجه | 410 StarVille Whitening Cleanser Foam، 409 StarVille Whitening CREAM، 408 StarVille Eye Contour GEL | 83,000 | 88,000 | 5,000 |
+| 441 | بكج العناية بالبشرة الجافة والحساسة وترميم حاجز البشرة | 405 SHAAN Facial Cleanser، 411 SHAAN CICA CREAM، 204 RUBORIL Expert SPF 50+ | 79,000 | 83,000 | 4,000 |
 
-**ملاحظة:** في 5 بكجات من 9 (112 و113 و221 و330 و441)، سعر البكج يساوي مجموع أسعار منتجاته بالضبط، فلا توفير للزبون. لذلك لا تكتب "وفّر" في منشوراتها، أو راجع أسعارها.
+**قاعدة التسعير:** كل الأسعار بالألف. أي خصم أو تعديل نسبي يُقرَّب إلى أقرب 1,000 دينار (مثال: 86,000 ناقص 5% = 81,700، فيصبح 82,000).
+
+**آخر تحديث للبكجات (26 ديسمبر 2026):** خصم 5% على البكجات التسعة. الأسعار السابقة: 110 بـ86,000، و111 بـ89,000، و112 بـ81,000، و113 بـ108,000، و220 بـ81,000، و221 بـ76,000، و330 بـ64,000، و440 بـ87,000، و441 بـ83,000. الخصم الفعلي بعد التقريب بين 4.5% و5.3%، لذلك اكتب في الإعلانات السعرين ("82,000 بدل 86,000") لا النسبة.
+
+**ملاحظة:** كل بكج صار أرخص من شراء منتجاته منفردة، والفرق في عمود "التوفير".
 
 النصوص الكاملة لكل منتج وبكج (لماذا يستخدم، طريقة الاستخدام، الجملة التسويقية بالعربي والإنجليزي) موجودة في `data/products.json` و`data/packages.json`.
 
@@ -290,7 +294,7 @@ Timco-Project/
   - 105 Sébionex Gel Nettoyant (تنظيف).
   - 106 Sébionex Trio (علاج اللمعة والرؤوس السوداء).
   - 108 Medisun SPF 50+ (حماية من الشمس).
-- **السعر:** 86,000 د.ع، بدل 88,000 د.ع عند شراء المنتجات منفردة.
+- **السعر:** 82,000 د.ع، بدل 88,000 د.ع عند شراء المنتجات منفردة.
 - **الصور:**
   - صورة البكج: `images/products/110.jpg` (1024×1024، فيها شعار timco وACM).
   - صور المنتجات: `images/products/106.jpg` (1024 بكسل)، و`105.jpg` و`108.jpg` (512 بكسل).
@@ -451,7 +455,7 @@ _آخر تحديث لهذا الدليل: 14 ديسمبر 2026._
 | `python3 website/update_data.py` | يأخذ الأسعار والنصوص والأقسام من `data/*.json` وأفضل الصور، ثم يبني الموقع. المنتج 202 بلا صورة لأن صورته خاطئة. |
 | `python3 website/build.py` | يبني الصفحات من القوالب، وينبّه إذا صارت صورة مشاركة قديمة. |
 | `python3 website/build.py --og` | يعيد رسم صور المشاركة أيضاً. يلزم بعد تغيير سعر أو اسم أو صورة. |
-| `python3 website/tools/preview.py` | يجمع الموقع كله في `website/preview.html` للمعاينة دون نشر (يحتاج `fonttools` و`brotli`). |
+| `python3 website/tools/preview.py` | للمعاينة دون نشر: ملف واحد `website/preview.html` للكمبيوتر، ومجلد `website/preview-web/` لصفحة خاصة تُفتح من الهاتف (يحتاج `fonttools` و`brotli`). |
 
 ### تُفعَّل من لوحات التحكم
 
