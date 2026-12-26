@@ -60,7 +60,7 @@ for path in ['index.html', '404.html'] + sorted(os.path.relpath(p, PUB) for p in
     body = links(re.search(r'<body[^>]*>(.*?)<script src=', h, re.S).group(1))
     body = re.sub(r' (?:srcset|sizes|imagesrcset)="[^"]*"', '', body)
     body = re.sub(r'src="(/[^"?]+)[^"]*"', r'src="{{\1}}"', body)
-    key = {'index.html': 'home', '404.html': '404'}.get(path) or 'p-' + path[2:-5]
+    key = {'index.html': 'home', '404.html': '404'}.get(path) or 'p-' + path[2:-5].replace('item-', '')
     pages[key] = {'title': title, 'attrs': attrs, 'body': body}
 
 

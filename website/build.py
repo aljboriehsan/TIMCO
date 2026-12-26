@@ -125,6 +125,12 @@ def load_data():
     return data
 
 
+def page_file(pid):
+    """Cloudflare Pages shows any file called 404.html for unknown addresses, so product 404 needs
+    another file name; public/_redirects keeps its address /p/404."""
+    return 'p/item-404.html' if int(pid) == 404 else f'p/{pid}.html'
+
+
 def share_key(it):
     """What a share image shows. When it changes, the image must be rendered again."""
     name = it['name_ar'] if it['kind'] == 'package' else it['name']
@@ -228,7 +234,7 @@ def main(render_og=False):
             {'@type': 'ListItem', 'position': 2, 'name': 'البكجات' if is_pkg else 'المنتجات',
              'item': SITE_URL + ('/#packages' if is_pkg else '/#products')},
             {'@type': 'ListItem', 'position': 3, 'name': name, 'item': url}]}
-        write(f'p/{pid}.html', fill(tpl, {
+        write(page_file(pid), fill(tpl, {
             'HEAD': head(f'{name} | تيمكو', desc, url, og_image(str(pid)), 'product'),
             'JSONLD': json.dumps([ld, breadcrumb], ensure_ascii=False).replace('</', '<\\/'),
             'HEADER': header, 'FOOTER': footer, 'ID': str(pid),
