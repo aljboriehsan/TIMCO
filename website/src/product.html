@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+{{HEAD}}
+<script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body data-page="product" data-id="{{ID}}">
+
+{{HEADER}}
+
+<nav class="crumbs" aria-label="breadcrumb">
+  <a href="/" data-k="nav_home">الرئيسية</a><span>/</span>
+  <a href="/#{{SECTION}}" data-k="{{SECTION_K}}">{{SECTION_LABEL}}</a><span>/</span>
+  <span id="crumbName">{{NAME}}</span>
+</nav>
+
+<main class="pdp" style="--cat-color:{{COLOR}}">
+  <div class="pdp-visual">{{VISUAL}}</div>
+  <div class="pdp-info">
+    <div class="card-top">
+      <span class="badge" id="pdCat">{{CATEGORY}}</span>
+      <div class="company-group"><span class="company">{{COMPANY}}</span><span class="prod-id"><bdi dir="ltr">#{{ID}}</bdi></span></div>
+    </div>
+    <h1 id="pdName">{{NAME}}</h1>
+    <p class="tagline" id="pdMkt">{{MKT}}</p>
+    <div class="pdp-price">{{PRICE}}<small data-k="price_unit">د.ع</small><span id="pdOff">{{OFF}}</span></div>
+    <div class="pdp-actions">
+      <button class="add-btn" id="pdAdd" type="button" data-add="{{ID}}"><span>أضف إلى السلة</span></button>
+      <a class="order-btn" id="pdOrder" href="{{WA}}" target="_blank" rel="noopener">{{WA_ICON}}<span data-k="order_btn">اطلب عبر واتساب</span></a>
+    </div>
+    <div class="mini-trust">
+      <div>{{I_CHECK}}<span data-k="trust1_t">منتجات أصلية</span></div>
+      <div>{{I_CHECK}}<span data-k="trust2_t">توصيل لكل المحافظات</span></div>
+      <div>{{I_CHECK}}<span data-k="trust3_t">الدفع عند الاستلام</span></div>
+      <div>{{I_CHECK}}<span data-k="trust4_t">استشارة صيدلانية</span></div>
+    </div>
+    {{DETAILS}}
+    <div class="share-row"><button type="button" id="pdShare" data-k="share">مشاركة</button></div>
+  </div>
+</main>
+
+<section class="block">
+  <div class="block-head"><div><h2 id="relatedTitle">{{RELATED_TITLE}}</h2></div></div>
+  <div class="grid" id="related"></div>
+</section>
+
+{{FOOTER}}
+
+<script src="/assets/data.js?v={{V_DATA}}"></script>
+<script src="/assets/app.js?v={{V_JS}}"></script>
+</body>
+</html>

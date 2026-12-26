@@ -1,0 +1,43 @@
+# Publishes website/public to Cloudflare Pages (project "timco") when it changes on main.
+# Needs two repository secrets (Settings > Secrets and variables > Actions):
+#   CLOUDFLARE_API_TOKEN   token with Account > Cloudflare Pages > Edit
+#   CLOUDFLARE_ACCOUNT_ID  account id
+# Without them the job ends with a notice and publishes nothing.
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+    paths: ['website/public/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Publish
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::Cloudflare secrets are not set, nothing was published."
+            exit 0
+          fi
+          # Run outside the checkout: wrangler 4 may otherwise write its own config into the repository.
+          cp -r website/public "$RUNNER_TEMP/site"
+          cd "$RUNNER_TEMP"
+          npx --yes wrangler@4 pages deploy site --project-name timco --branch main --commit-dirty=true

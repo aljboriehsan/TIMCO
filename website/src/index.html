@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+{{HEAD}}
+<link rel="preload" as="image" href="/img/site/hero-1-800.webp" imagesrcset="/img/site/hero-1-800.webp 800w, /img/site/hero-1-1200.webp 1200w" imagesizes="(max-width:820px) 92vw, 520px">
+<script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body data-page="home">
+
+{{HEADER}}
+
+<section class="hero">
+  <div>
+    <h1 data-k="hero_h1">دليلك الكامل للعناية بالبشرة <span>والمكملات</span></h1>
+    <p data-k="hero_p">منتجات أصلية من شركات عالمية موثوقة، مع شرح واضح لكل منتج: سبب الاستخدام، وطريقة الاستخدام، والسعر. أضف ما تحتاجه إلى السلة، وأرسل طلبك عبر واتساب، وادفع عند الاستلام.</p>
+    <div class="hero-actions">
+      <a class="wa-btn" href="#packages"><span data-k="hero_wa">تصفح البكجات</span></a>
+      <a class="btn-outline" href="#products" data-k="hero_browse">تصفح المنتجات</a>
+    </div>
+  </div>
+  <div class="hero-carousel" id="heroCarousel">
+    <div class="carousel-track" id="carouselTrack">
+      <div class="carousel-slide"><img src="/img/site/hero-1-800.webp" srcset="/img/site/hero-1-800.webp 800w, /img/site/hero-1-1200.webp 1200w" sizes="(max-width:820px) 92vw, 520px" alt="timco" width="1200" height="669" fetchpriority="high"></div>
+      <div class="carousel-slide"><img src="/img/site/hero-2-800.webp" srcset="/img/site/hero-2-800.webp 800w, /img/site/hero-2-1200.webp 1200w" sizes="(max-width:820px) 92vw, 520px" alt="timco" width="1200" height="669" loading="lazy"></div>
+      <div class="carousel-slide"><img src="/img/site/hero-3-800.webp" srcset="/img/site/hero-3-800.webp 800w, /img/site/hero-3-1200.webp 1200w" sizes="(max-width:820px) 92vw, 520px" alt="timco" width="1200" height="669" loading="lazy"></div>
+    </div>
+    <button class="carousel-arrow prev" id="carPrev" type="button" aria-label="Previous">‹</button>
+    <button class="carousel-arrow next" id="carNext" type="button" aria-label="Next">›</button>
+    <div class="carousel-dots" id="carouselDots">
+      <button class="active" type="button" aria-label="1"></button>
+      <button type="button" aria-label="2"></button>
+      <button type="button" aria-label="3"></button>
+    </div>
+  </div>
+</section>
+
+{{TRUST}}
+
+<section class="block" id="products">
+  <div class="block-head">
+    <div>
+      <h2 data-k="products_h2">المنتجات</h2>
+      <p data-k="products_p">تصفّح حسب القسم أو الشركة، أو ابحث بالاسم بالعربية أو الإنجليزية أو برقم المنتج.</p>
+    </div>
+  </div>
+  <div class="filters">
+    <input id="prodSearch" type="search" data-k-ph="search_ph" placeholder="ابحث عن منتج..." aria-label="search">
+    <select id="prodCat" aria-label="category"></select>
+    <select id="prodBrand" aria-label="brand"></select>
+  </div>
+  <div class="grid" id="productsGrid">{{NOSCRIPT_PRODUCTS}}</div>
+</section>
+
+<section class="block" id="packages">
+  <div class="block-head">
+    <div>
+      <h2 data-k="packages_h2">البكجات</h2>
+      <p data-k="packages_p">مجموعات عناية متكاملة مصممة حسب الاستخدام، بسعر أفضل من شراء كل منتج على حدة.</p>
+    </div>
+  </div>
+  <div class="filters">
+    <select id="pkgCat" aria-label="category"></select>
+    <select id="pkgBrand" aria-label="brand"></select>
+  </div>
+  <div class="grid" id="packagesGrid">{{NOSCRIPT_PACKAGES}}</div>
+</section>
+
+{{FOOTER}}
+
+<script src="/assets/data.js?v={{V_DATA}}"></script>
+<script src="/assets/app.js?v={{V_JS}}"></script>
+</body>
+</html>
