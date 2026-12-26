@@ -24,10 +24,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=d352aea3">
+<link rel="stylesheet" href="/assets/site.css?v=1d6bf0d0">
 
 </head>
-<body data-page="404">
+<body data-page="404" data-v="ab177b7a">
 
 <header class="site">
   <div class="header-inner">
@@ -100,6 +100,23 @@
 
 
 <script src="/assets/data.js?v=6d3f3d9c"></script>
-<script src="/assets/app.js?v=b6572a3f"></script>
+<script src="/assets/app.js?v=761c9901"></script>
+<script>
+/* If the scripts did not run (bad copy in a cache, weak connection), ask for fresh copies. The page is complete without them. */
+(function () {
+  var root = document.documentElement, tries = 0;
+  function get(src, next) { var s = document.createElement('script'); s.src = src; s.onload = s.onerror = next; document.body.appendChild(s); }
+  function retry() {
+    if (window.TIMCO_READY || tries === 3) return;
+    tries++;
+    setTimeout(function () {
+      var fresh = '&retry=' + Date.now();
+      function app() { if (window.DATA) get('/assets/app.js?v=761c9901' + fresh, retry); else retry(); }
+      if (window.DATA) app(); else get('/assets/data.js?v=6d3f3d9c' + fresh, app);
+    }, (tries - 1) * 2000);
+  }
+  if (!window.TIMCO_READY) { root.classList.add('nojs'); retry(); }
+})();
+</script>
 </body>
 </html>

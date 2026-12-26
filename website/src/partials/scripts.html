@@ -1,0 +1,19 @@
+<script src="/assets/data.js?v={{V_DATA}}"></script>
+<script src="/assets/app.js?v={{V_JS}}"></script>
+<script>
+/* If the scripts did not run (bad copy in a cache, weak connection), ask for fresh copies. The page is complete without them. */
+(function () {
+  var root = document.documentElement, tries = 0;
+  function get(src, next) { var s = document.createElement('script'); s.src = src; s.onload = s.onerror = next; document.body.appendChild(s); }
+  function retry() {
+    if (window.TIMCO_READY || tries === 3) return;
+    tries++;
+    setTimeout(function () {
+      var fresh = '&retry=' + Date.now();
+      function app() { if (window.DATA) get('/assets/app.js?v={{V_JS}}' + fresh, retry); else retry(); }
+      if (window.DATA) app(); else get('/assets/data.js?v={{V_DATA}}' + fresh, app);
+    }, (tries - 1) * 2000);
+  }
+  if (!window.TIMCO_READY) { root.classList.add('nojs'); retry(); }
+})();
+</script>
