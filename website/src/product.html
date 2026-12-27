@@ -4,7 +4,7 @@
 {{HEAD}}
 <script type="application/ld+json">{{JSONLD}}</script>
 </head>
-<body data-page="product" data-id="{{ID}}">
+<body data-page="product" data-id="{{ID}}" data-v="{{V_SW}}">
 
 {{HEADER}}
 
@@ -41,12 +41,10 @@
 
 <section class="block">
   <div class="block-head"><div><h2 id="relatedTitle">{{RELATED_TITLE}}</h2></div></div>
-  <div class="grid" id="related"></div>
+  <div class="grid" id="related">{{RELATED}}</div>
 </section>
 
 {{FOOTER}}
 
-<script src="/assets/data.js?v={{V_DATA}}"></script>
-<script src="/assets/app.js?v={{V_JS}}"></script>
-</body>
+{{SCRIPTS}}</body>
 </html>

@@ -123,6 +123,7 @@ const waLink = msg => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)
 const ITEMS = {};
 DATA.products.forEach(p => { ITEMS[p.id] = Object.assign({kind: 'product'}, p); });
 DATA.packages.forEach(p => { ITEMS[p.id] = Object.assign({kind: 'package', name: p.name_en}, p); });
+window.TIMCO_READY = true;                        // tells the page not to load the scripts again
 const nameOf = it => it.kind === 'package' ? (LANG === 'ar' ? it.name_ar : it.name_en) : it.name;
 const imgSrc = (it, w) => `/img/p/${it.id}-${w}.webp?v=${it.iv}`;
 const srcSet = it => it.img_w > 400 ? `${imgSrc(it, 400)} 400w, ${imgSrc(it, 800)} ${Math.min(it.img_w, 800)}w` : `${imgSrc(it, 400)} 400w`;
@@ -426,11 +427,12 @@ if (PAGE === 'home') initHome();
 applyLang();
 updateCartUI();
 const yr = $('#year'); if (yr) yr.textContent = new Date().getFullYear();
+document.documentElement.classList.remove('nojs');
 if (location.hash === '#cart') openCart();
 window.addEventListener('pageshow', e => { if (e.persisted) syncCart(); });
 window.addEventListener('storage', e => { if (e.key === CART_KEY) syncCart(); });
 
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
-  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js?v=' + (document.body.dataset.v || '')).catch(() => {}));
 }
 })();

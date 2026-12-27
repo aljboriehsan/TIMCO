@@ -356,3 +356,10 @@
     .pdp-visual{position:static;padding:14px;aspect-ratio:auto;height:300px;}
     .pdp-info h1{font-size:1.45rem;}
   }
+
+  /* the scripts did not run: hide what needs them and make the WhatsApp button the main one */
+  .wa-icon-btn b{display:none;}
+  .nojs .filters, .nojs [data-open-cart], .nojs #langToggle, .nojs .add-btn, .nojs #pdShare,
+  .nojs #carPrev, .nojs #carNext, .nojs .carousel-dots{display:none;}
+  .nojs .wa-icon-btn{flex:1;width:auto;gap:8px;min-height:42px;}
+  .nojs .wa-icon-btn b{display:inline;font-size:.85rem;}

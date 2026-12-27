@@ -131,6 +131,52 @@ def page_file(pid):
     return 'p/item-404.html' if int(pid) == 404 else f'p/{pid}.html'
 
 
+CARD_ICONS = (f'<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" {ICON_WA[5:-6]}</symbol></svg>')
+
+
+def card_html(it, items):
+    """The full Arabic card, the same as cardHTML() in app.js, so the shop is complete even if the script never runs."""
+    pid, name = it['id'], it['name']
+    img, sizes = srcset(it) if it.get('image') else ('', '')
+    visual = (f'<a class="card-link card-visual has-photo" href="/p/{pid}"><img src="{img.replace("-800.webp", "-400.webp")}" '
+              f'srcset="{sizes if it["img_w"] > 400 else sizes.split(", ")[0]}" sizes="(max-width:560px) 92vw, 280px" alt="{esc(name)}" '
+              'loading="lazy" decoding="async" width="400" height="400"></a>' if img else
+              f'<a class="card-link card-visual" href="/p/{pid}"><span class="ph-note">الصورة قريباً</span></a>')
+    how = f'<div class="detail-block"><b>طريقة الاستخدام</b>{it["how_ar"]}</div>'
+    if it['kind'] == 'package':
+        names = '، '.join(items[x]['name'] for x in it['product_ids'] if x in items)
+        extra = (f'<div class="pkg-includes"><b>يحتوي على:</b> {esc(names)}</div><details><summary>طريقة الاستخدام</summary>'
+                 f'<div class="detail-block">{it["how_ar"].replace(chr(10), "<br>")}</div></details>')
+    else:
+        extra = ('<details><summary>التفاصيل</summary>'
+                 f'<div class="detail-block"><b>سبب الاستخدام</b>{it["why_ar"]}</div>{how}</details>')
+    was, off = '', ''
+    if it.get('price_before'):
+        was = f'<del>{fmt(it["price_before"])}</del>'
+        off = f'<span class="off">خصم {fmt(it["price_before"] - it["price"])} د.ع</span>'
+    return (f'<div class="card" style="--cat-color:{CAT_COLOR.get(it["category_ar"], "#1F5C8B")}">{visual}<div class="card-body">'
+            f'<div class="card-top"><span class="badge">{esc(it["category_ar"])}</span><div class="company-group">'
+            f'<span class="company">{esc(it["company"])}</span><span class="prod-id"><bdi dir="ltr">#{pid}</bdi></span></div></div>'
+            f'<h3><a href="/p/{pid}">{esc(name)}</a></h3><p class="tagline">{esc(it["mkt_ar"])}</p>{extra}'
+            f'<div class="price-row"><div class="price">{fmt(it["price"])}<small>د.ع</small>{was}</div>{off}</div>'
+            f'<div class="card-actions"><button class="add-btn" type="button" data-add="{pid}"><span>أضف إلى السلة</span></button>'
+            f'<a class="wa-icon-btn" target="_blank" rel="noopener" aria-label="اطلب عبر واتساب" title="اطلب عبر واتساب" href="{wa_order(it)}">'
+            '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg><b>اطلب عبر واتساب</b></a></div></div></div>')
+
+
+def wa_order(it):
+    return f'https://wa.me/{WA}?text=' + urllib.parse.quote(f'مرحباً تيمكو، أريد طلب: {it["name"]} (#{it["id"]})', safe="!'()*")
+
+
+def related(it, items):
+    """The same choice as renderProductPage() in app.js."""
+    if it['kind'] == 'package':
+        return [items[x] for x in it['product_ids'] if x in items]
+    packs = [k for k in items.values() if k['kind'] == 'package' and it['id'] in k['product_ids']]
+    same = [p for p in items.values() if p['kind'] == 'product' and p['category_ar'] == it['category_ar'] and p['id'] != it['id']]
+    return packs + sorted(same, key=lambda p: p['company'] != it['company'])[:8]
+
+
 def share_key(it):
     """What a share image shows. When it changes, the image must be rendered again."""
     name = it['name_ar'] if it['kind'] == 'package' else it['name']
@@ -146,6 +192,8 @@ def main(render_og=False):
         'V_JS': short_hash(read('assets/app.js')),
         'V_DATA': short_hash(data_js),
     }
+    versions['V_SW'] = short_hash(''.join(versions.values()) + read('src/sw.js'))
+    versions['SCRIPTS'] = fill(read('src/partials/scripts.html'), versions)
     header = fill(read('src/partials/header.html'), {'WA_ICON': ICON_WA})
     footer = read('src/partials/footer.html')
     head_tpl = read('src/partials/head.html')
@@ -183,16 +231,15 @@ def main(render_og=False):
                         'https://www.facebook.com/share/1E6rN7bcDy/']},
         ],
     }
-    links = lambda lst: ''.join(f'<a class="card" href="/p/{x["id"]}"><div class="card-body"><h3>{esc(x["name"])}</h3>'
-                                f'<div class="price">{fmt(x["price"])}<small>د.ع</small></div></div></a>' for x in lst)
+    cards = lambda lst: ''.join(card_html(x, items) for x in lst)
     home_desc = ('تيمكو: متجر عراقي لمنتجات العناية بالبشرة والشعر والمكملات من ACM وISISPHARMA وNoreva. '
                  'منتجات أصلية، توصيل لكل المحافظات، والدفع عند الاستلام. اطلب عبر واتساب.')
     write('index.html', fill(read('src/index.html'), {
         'HEAD': head('timco | تيمكو: العناية بالبشرة والمكملات', home_desc, SITE_URL + '/', og_image('home')),
         'JSONLD': json.dumps(store, ensure_ascii=False).replace('</', '<\\/'),
         'HEADER': header, 'FOOTER': footer, 'TRUST': trust,
-        'NOSCRIPT_PRODUCTS': links(data['products']),
-        'NOSCRIPT_PACKAGES': links([dict(k, name=k['name_ar']) for k in data['packages']]),
+        'PRODUCT_CARDS': CARD_ICONS + cards(x for x in items.values() if x['kind'] == 'product'),
+        'PACKAGE_CARDS': cards(x for x in items.values() if x['kind'] == 'package'),
         **versions,
     }))
 
@@ -246,8 +293,7 @@ def main(render_og=False):
             'PRICE': fmt(it['price']),
             'OFF': (f'<del>{fmt(it["price_before"])}</del><span class="off">خصم {fmt(it["price_before"] - it["price"])} د.ع</span>'
                     if it.get('price_before') else ''),
-            'WA': f'https://wa.me/{WA}?text=' + urllib.parse.quote(
-                f'مرحباً تيمكو، أريد طلب: {name} (#{pid})'),
+            'WA': wa_order(it), 'RELATED': CARD_ICONS + cards(related(it, items)),
             'WA_ICON': ICON_WA, 'I_CHECK': ICON_CHECK, 'DETAILS': details,
             'RELATED_TITLE': 'منتجات البكج' if is_pkg else 'قد يهمك أيضاً',
             **versions,
@@ -260,7 +306,7 @@ def main(render_og=False):
     write('404.html', fill(read('src/404.html'), {'HEAD': page_head, 'HEADER': header, 'FOOTER': footer, **versions}))
 
     # ---------- service worker ----------
-    write('sw.js', fill(read('src/sw.js'), {'VERSION': short_hash(''.join(versions.values())), **versions}))
+    write('sw.js', fill(read('src/sw.js'), {'VERSION': versions['V_SW'], **versions}))
 
     # ---------- sitemap ----------
     today = datetime.date.today().isoformat()

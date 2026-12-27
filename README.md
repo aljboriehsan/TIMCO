@@ -434,7 +434,7 @@ _آخر تحديث لهذا الدليل: 14 ديسمبر 2026._
 - **العنوان الرسمي:** https://timcoiq.com (و https://www.timcoiq.com يعرض الموقع نفسه بلا تحويل). الرابط الاحتياطي: https://timco.pages.dev
 - **النطاق:** رُبط في 26 ديسمبر 2026. الـ Nameservers في GoDaddy هي `dan.ns.cloudflare.com` و`serenity.ns.cloudflare.com`، فسجلات DNS تُدار من Cloudflare فقط. السجلان `timcoiq.com` و`www` من نوع CNAME إلى `timco.pages.dev`، والشهادة تُجدَّد تلقائياً.
 - **لا يوجد بريد على النطاق:** لا توجد سجلات MX بعد.
-- **النسخة المنشورة:** نُشر الموقع الجديد (السلة وصفحات المنتجات وخصم البكجات) على `timcoiq.com` في 26 ديسمبر 2026، برقم النشر `ba8bff14`. للرجوع إلى النسخة السابقة: Cloudflare ← Workers & Pages ← `timco` ← Deployments، ثم Rollback على النشر `5dc44543`.
+- **النسخة المنشورة:** نُشر الموقع الجديد (السلة وصفحات المنتجات وخصم البكجات) على `timcoiq.com` في 26 ديسمبر 2026، برقم النشر `e16734cc`. للرجوع إلى النسخة السابقة: Cloudflare ← Workers & Pages ← `timco` ← Deployments، ثم Rollback على النشر `5dc44543`.
 - **النشر لا يزال يدوياً:** الدمج في `main` لا يحدّث الموقع وحده إلى أن يُفعَّل النشر التلقائي (أدناه).
 - **ما يُنشر:** محتوى `website/public/` فقط. للنشر اليدوي انسخه إلى مجلد مؤقت خارج المستودع ثم شغّل:
   `npx wrangler@4 pages deploy <المجلد> --project-name timco --branch main`
@@ -451,6 +451,7 @@ _آخر تحديث لهذا الدليل: 14 ديسمبر 2026._
 - `website/src/`: القوالب (`index.html` و`product.html` و`404.html` و`partials/`) والبيانات `site-data.json`. **لا تعدّل `index.html` أو `p/*.html` داخل `public/` يدوياً**، فهي تُولَّد.
 - `website/public/assets/`: التنسيق `site.css` والبرنامج `app.js` (السلة واللغة والبحث)، ويُعدَّلان يدوياً. أما `data.js` فيُولَّد.
 - `website/public/p/{id}.html`: صفحة لكل منتج وبكج، ورابطها `https://timcoiq.com/p/{id}`. الاستثناء: المنتج 404 ملفه `item-404.html`، لأن Cloudflare يحجز اسم `404.html` لصفحة "غير موجود"، والملف `_redirects` يبقي رابطه `/p/404`.
+- الصفحات كاملة بلا JavaScript: `build.py` يكتب البطاقات بصورها وأسعارها وزر واتساب (`card_html`)، ويجب أن تطابق `cardHTML` في `app.js`. وإن فشل تحميل البرنامج، يعيد `src/partials/scripts.html` المحاولة ثلاث مرات.
 - `website/public/og/{id}.jpg`: صورة المشاركة لكل منتج، وفيها الاسم والسعر.
 
 | الأمر (من جذر المستودع) | ما يفعله |
